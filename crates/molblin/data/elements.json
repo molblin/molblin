@@ -1,0 +1,2252 @@
+[
+  {
+    "atomic_number": 1,
+    "symbol": "H",
+    "name": "Hydrogen",
+    "standard_atomic_weight": 1.008,
+    "monoisotopic_mass": 1.007825032,
+    "valence_electrons": 1,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": false,
+    "neutral_valences": [1],
+    "charged_valences": [
+      {"charge": -1, "valences": [0]},
+      {"charge": 1, "valences": [0]}
+    ],
+    "isotopes": [
+      {"mass_number": 1, "exact_mass": 1.007825032, "abundance": 0.999885},
+      {"mass_number": 2, "exact_mass": 2.01410178, "abundance": 0.000115},
+      {"mass_number": 3, "exact_mass": 3.01604928, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 2,
+    "symbol": "He",
+    "name": "Helium",
+    "standard_atomic_weight": 4.002602,
+    "monoisotopic_mass": 4.00260325465,
+    "valence_electrons": 2,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 3, "exact_mass": 3.01602932199, "abundance": 2e-06},
+      {"mass_number": 4, "exact_mass": 4.00260325465, "abundance": 0.999998}
+    ]
+  },
+  {
+    "atomic_number": 3,
+    "symbol": "Li",
+    "name": "Lithium",
+    "standard_atomic_weight": 6.94,
+    "monoisotopic_mass": 7.01600343429,
+    "valence_electrons": 1,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 6, "exact_mass": 6.0151228874, "abundance": 0.0759},
+      {"mass_number": 7, "exact_mass": 7.01600343429, "abundance": 0.9241}
+    ]
+  },
+  {
+    "atomic_number": 4,
+    "symbol": "Be",
+    "name": "Beryllium",
+    "standard_atomic_weight": 9.0121831,
+    "monoisotopic_mass": 9.01218303446,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 9, "exact_mass": 9.01218303446, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 5,
+    "symbol": "B",
+    "name": "Boron",
+    "standard_atomic_weight": 10.81,
+    "monoisotopic_mass": 11.009305166,
+    "valence_electrons": 3,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [3],
+    "charged_valences": [
+      {"charge": -1, "valences": [4]},
+      {"charge": 1, "valences": [2]}
+    ],
+    "isotopes": [
+      {"mass_number": 10, "exact_mass": 10.012936861, "abundance": 0.199},
+      {"mass_number": 11, "exact_mass": 11.009305166, "abundance": 0.801}
+    ]
+  },
+  {
+    "atomic_number": 6,
+    "symbol": "C",
+    "name": "Carbon",
+    "standard_atomic_weight": 12.011,
+    "monoisotopic_mass": 12.0,
+    "valence_electrons": 4,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": false,
+    "neutral_valences": [4],
+    "charged_valences": [
+      {"charge": -1, "valences": [3]},
+      {"charge": 1, "valences": [3]}
+    ],
+    "isotopes": [
+      {"mass_number": 12, "exact_mass": 12.0, "abundance": 0.9893},
+      {"mass_number": 13, "exact_mass": 13.00335483522, "abundance": 0.0107}
+    ]
+  },
+  {
+    "atomic_number": 7,
+    "symbol": "N",
+    "name": "Nitrogen",
+    "standard_atomic_weight": 14.007,
+    "monoisotopic_mass": 14.00307400414,
+    "valence_electrons": 5,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [3],
+    "charged_valences": [
+      {"charge": -1, "valences": [2]},
+      {"charge": 1, "valences": [4]}
+    ],
+    "isotopes": [
+      {"mass_number": 14, "exact_mass": 14.00307400414, "abundance": 0.99636},
+      {"mass_number": 15, "exact_mass": 15.00010889826, "abundance": 0.00364}
+    ]
+  },
+  {
+    "atomic_number": 8,
+    "symbol": "O",
+    "name": "Oxygen",
+    "standard_atomic_weight": 15.999,
+    "monoisotopic_mass": 15.99491461902,
+    "valence_electrons": 6,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [2],
+    "charged_valences": [
+      {"charge": -1, "valences": [1]},
+      {"charge": 1, "valences": [3]}
+    ],
+    "isotopes": [
+      {"mass_number": 16, "exact_mass": 15.99491461902, "abundance": 0.99757},
+      {"mass_number": 17, "exact_mass": 16.99913175585, "abundance": 0.00038},
+      {"mass_number": 18, "exact_mass": 17.99915961214, "abundance": 0.00205}
+    ]
+  },
+  {
+    "atomic_number": 9,
+    "symbol": "F",
+    "name": "Fluorine",
+    "standard_atomic_weight": 18.998403162,
+    "monoisotopic_mass": 18.99840316195,
+    "valence_electrons": 7,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": true,
+    "is_heteroatom": true,
+    "neutral_valences": [1],
+    "charged_valences": [
+      {"charge": -1, "valences": [0]},
+      {"charge": 1, "valences": [2]}
+    ],
+    "isotopes": [
+      {"mass_number": 19, "exact_mass": 18.99840316195, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 10,
+    "symbol": "Ne",
+    "name": "Neon",
+    "standard_atomic_weight": 20.1797,
+    "monoisotopic_mass": 19.99244016879,
+    "valence_electrons": 8,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 20, "exact_mass": 19.99244016879, "abundance": 0.9048},
+      {"mass_number": 21, "exact_mass": 20.993846679, "abundance": 0.0027},
+      {"mass_number": 22, "exact_mass": 21.99138509818, "abundance": 0.0925}
+    ]
+  },
+  {
+    "atomic_number": 11,
+    "symbol": "Na",
+    "name": "Sodium",
+    "standard_atomic_weight": 22.98976928,
+    "monoisotopic_mass": 22.98976928195,
+    "valence_electrons": 1,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 23, "exact_mass": 22.98976928195, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 12,
+    "symbol": "Mg",
+    "name": "Magnesium",
+    "standard_atomic_weight": 24.305,
+    "monoisotopic_mass": 23.985041689,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 24, "exact_mass": 23.985041689, "abundance": 0.7899},
+      {"mass_number": 25, "exact_mass": 24.985836967, "abundance": 0.1},
+      {"mass_number": 26, "exact_mass": 25.982592972, "abundance": 0.1101}
+    ]
+  },
+  {
+    "atomic_number": 13,
+    "symbol": "Al",
+    "name": "Aluminium",
+    "standard_atomic_weight": 26.9815384,
+    "monoisotopic_mass": 26.981538408,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [
+      {"charge": -1, "valences": [4]}
+    ],
+    "isotopes": [
+      {"mass_number": 27, "exact_mass": 26.981538408, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 14,
+    "symbol": "Si",
+    "name": "Silicon",
+    "standard_atomic_weight": 28.085,
+    "monoisotopic_mass": 27.97692653425,
+    "valence_electrons": 4,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [4],
+    "charged_valences": [
+      {"charge": -2, "valences": [6]},
+      {"charge": -1, "valences": [5]}
+    ],
+    "isotopes": [
+      {"mass_number": 28, "exact_mass": 27.97692653425, "abundance": 0.92223},
+      {"mass_number": 29, "exact_mass": 28.97649466409, "abundance": 0.04685},
+      {"mass_number": 30, "exact_mass": 29.973770137, "abundance": 0.03092}
+    ]
+  },
+  {
+    "atomic_number": 15,
+    "symbol": "P",
+    "name": "Phosphorus",
+    "standard_atomic_weight": 30.973761998,
+    "monoisotopic_mass": 30.97376199736,
+    "valence_electrons": 5,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [3, 5],
+    "charged_valences": [
+      {"charge": -1, "valences": [2, 4, 6]},
+      {"charge": 1, "valences": [4]}
+    ],
+    "isotopes": [
+      {"mass_number": 31, "exact_mass": 30.97376199736, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 16,
+    "symbol": "S",
+    "name": "Sulfur",
+    "standard_atomic_weight": 32.06,
+    "monoisotopic_mass": 31.97207117332,
+    "valence_electrons": 6,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [2, 4, 6],
+    "charged_valences": [
+      {"charge": -1, "valences": [1, 3, 5]},
+      {"charge": 1, "valences": [3, 5]}
+    ],
+    "isotopes": [
+      {"mass_number": 32, "exact_mass": 31.97207117332, "abundance": 0.9499},
+      {"mass_number": 33, "exact_mass": 32.97145890841, "abundance": 0.0075},
+      {"mass_number": 34, "exact_mass": 33.967867012, "abundance": 0.0425},
+      {"mass_number": 36, "exact_mass": 35.967080696, "abundance": 0.0001}
+    ]
+  },
+  {
+    "atomic_number": 17,
+    "symbol": "Cl",
+    "name": "Chlorine",
+    "standard_atomic_weight": 35.45,
+    "monoisotopic_mass": 34.968852696,
+    "valence_electrons": 7,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": true,
+    "is_heteroatom": true,
+    "neutral_valences": [1, 3, 5, 7],
+    "charged_valences": [
+      {"charge": -1, "valences": [0]},
+      {"charge": 1, "valences": [2]}
+    ],
+    "isotopes": [
+      {"mass_number": 35, "exact_mass": 34.968852696, "abundance": 0.7576},
+      {"mass_number": 37, "exact_mass": 36.965902567, "abundance": 0.2424}
+    ]
+  },
+  {
+    "atomic_number": 18,
+    "symbol": "Ar",
+    "name": "Argon",
+    "standard_atomic_weight": 39.95,
+    "monoisotopic_mass": 39.9623831175,
+    "valence_electrons": 8,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 36, "exact_mass": 35.967545105, "abundance": 0.003336},
+      {"mass_number": 38, "exact_mass": 37.962732099, "abundance": 0.000629},
+      {"mass_number": 40, "exact_mass": 39.9623831175, "abundance": 0.996035}
+    ]
+  },
+  {
+    "atomic_number": 19,
+    "symbol": "K",
+    "name": "Potassium",
+    "standard_atomic_weight": 39.0983,
+    "monoisotopic_mass": 38.96370648023,
+    "valence_electrons": 1,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 39, "exact_mass": 38.96370648023, "abundance": 0.932581},
+      {"mass_number": 40, "exact_mass": 39.96399816, "abundance": 0.000117},
+      {"mass_number": 41, "exact_mass": 40.96182525159, "abundance": 0.067302}
+    ]
+  },
+  {
+    "atomic_number": 20,
+    "symbol": "Ca",
+    "name": "Calcium",
+    "standard_atomic_weight": 40.078,
+    "monoisotopic_mass": 39.962590859,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 40, "exact_mass": 39.962590859, "abundance": 0.96941},
+      {"mass_number": 42, "exact_mass": 41.95861736, "abundance": 0.00647},
+      {"mass_number": 43, "exact_mass": 42.958765948, "abundance": 0.00135},
+      {"mass_number": 44, "exact_mass": 43.955481755, "abundance": 0.02086},
+      {"mass_number": 46, "exact_mass": 45.95368968, "abundance": 4e-05},
+      {"mass_number": 48, "exact_mass": 47.952522647, "abundance": 0.00187}
+    ]
+  },
+  {
+    "atomic_number": 21,
+    "symbol": "Sc",
+    "name": "Scandium",
+    "standard_atomic_weight": 44.955907,
+    "monoisotopic_mass": 44.955907062,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 45, "exact_mass": 44.955907062, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 22,
+    "symbol": "Ti",
+    "name": "Titanium",
+    "standard_atomic_weight": 47.867,
+    "monoisotopic_mass": 47.947940656,
+    "valence_electrons": 4,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 46, "exact_mass": 45.952626336, "abundance": 0.0825},
+      {"mass_number": 47, "exact_mass": 46.951757471, "abundance": 0.0744},
+      {"mass_number": 48, "exact_mass": 47.947940656, "abundance": 0.7372},
+      {"mass_number": 49, "exact_mass": 48.947864369, "abundance": 0.0541},
+      {"mass_number": 50, "exact_mass": 49.9447856, "abundance": 0.0518}
+    ]
+  },
+  {
+    "atomic_number": 23,
+    "symbol": "V",
+    "name": "Vanadium",
+    "standard_atomic_weight": 50.9415,
+    "monoisotopic_mass": 50.94395765,
+    "valence_electrons": 5,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 50, "exact_mass": 49.947156662, "abundance": 0.0025},
+      {"mass_number": 51, "exact_mass": 50.94395765, "abundance": 0.9975}
+    ]
+  },
+  {
+    "atomic_number": 24,
+    "symbol": "Cr",
+    "name": "Chromium",
+    "standard_atomic_weight": 51.9961,
+    "monoisotopic_mass": 51.940504683,
+    "valence_electrons": 6,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 50, "exact_mass": 49.94604219, "abundance": 0.04345},
+      {"mass_number": 52, "exact_mass": 51.940504683, "abundance": 0.83789},
+      {"mass_number": 53, "exact_mass": 52.940646251, "abundance": 0.09501},
+      {"mass_number": 54, "exact_mass": 53.938877252, "abundance": 0.02365}
+    ]
+  },
+  {
+    "atomic_number": 25,
+    "symbol": "Mn",
+    "name": "Manganese",
+    "standard_atomic_weight": 54.938043,
+    "monoisotopic_mass": 54.938043798,
+    "valence_electrons": 7,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 55, "exact_mass": 54.938043798, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 26,
+    "symbol": "Fe",
+    "name": "Iron",
+    "standard_atomic_weight": 55.845,
+    "monoisotopic_mass": 55.934936176,
+    "valence_electrons": 8,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 54, "exact_mass": 53.939608888, "abundance": 0.05845},
+      {"mass_number": 56, "exact_mass": 55.934936176, "abundance": 0.91754},
+      {"mass_number": 57, "exact_mass": 56.935392589, "abundance": 0.02119},
+      {"mass_number": 58, "exact_mass": 57.933274193, "abundance": 0.00282}
+    ]
+  },
+  {
+    "atomic_number": 27,
+    "symbol": "Co",
+    "name": "Cobalt",
+    "standard_atomic_weight": 58.933194,
+    "monoisotopic_mass": 58.933194123,
+    "valence_electrons": 9,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 59, "exact_mass": 58.933194123, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 28,
+    "symbol": "Ni",
+    "name": "Nickel",
+    "standard_atomic_weight": 58.6934,
+    "monoisotopic_mass": 57.935342252,
+    "valence_electrons": 10,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 58, "exact_mass": 57.935342252, "abundance": 0.680769},
+      {"mass_number": 60, "exact_mass": 59.930785727, "abundance": 0.262231},
+      {"mass_number": 61, "exact_mass": 60.931055415, "abundance": 0.011399},
+      {"mass_number": 62, "exact_mass": 61.928345255, "abundance": 0.036345},
+      {"mass_number": 64, "exact_mass": 63.927966715, "abundance": 0.009256}
+    ]
+  },
+  {
+    "atomic_number": 29,
+    "symbol": "Cu",
+    "name": "Copper",
+    "standard_atomic_weight": 63.546,
+    "monoisotopic_mass": 62.929597618,
+    "valence_electrons": 11,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 63, "exact_mass": 62.929597618, "abundance": 0.6915},
+      {"mass_number": 65, "exact_mass": 64.92778971, "abundance": 0.3085}
+    ]
+  },
+  {
+    "atomic_number": 30,
+    "symbol": "Zn",
+    "name": "Zinc",
+    "standard_atomic_weight": 65.38,
+    "monoisotopic_mass": 63.929142036,
+    "valence_electrons": 12,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 64, "exact_mass": 63.929142036, "abundance": 0.4917},
+      {"mass_number": 66, "exact_mass": 65.926033998, "abundance": 0.2773},
+      {"mass_number": 67, "exact_mass": 66.927127768, "abundance": 0.0404},
+      {"mass_number": 68, "exact_mass": 67.924844338, "abundance": 0.1845},
+      {"mass_number": 70, "exact_mass": 69.925318903, "abundance": 0.0061}
+    ]
+  },
+  {
+    "atomic_number": 31,
+    "symbol": "Ga",
+    "name": "Gallium",
+    "standard_atomic_weight": 69.723,
+    "monoisotopic_mass": 68.925573457,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 69, "exact_mass": 68.925573457, "abundance": 0.60108},
+      {"mass_number": 71, "exact_mass": 70.924702606, "abundance": 0.39892}
+    ]
+  },
+  {
+    "atomic_number": 32,
+    "symbol": "Ge",
+    "name": "Germanium",
+    "standard_atomic_weight": 72.63,
+    "monoisotopic_mass": 73.921177759,
+    "valence_electrons": 4,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [4],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 70, "exact_mass": 69.924248596, "abundance": 0.2052},
+      {"mass_number": 72, "exact_mass": 71.922075823, "abundance": 0.2745},
+      {"mass_number": 73, "exact_mass": 72.923458953, "abundance": 0.0776},
+      {"mass_number": 74, "exact_mass": 73.921177759, "abundance": 0.3652},
+      {"mass_number": 76, "exact_mass": 75.921402723, "abundance": 0.0775}
+    ]
+  },
+  {
+    "atomic_number": 33,
+    "symbol": "As",
+    "name": "Arsenic",
+    "standard_atomic_weight": 74.921595,
+    "monoisotopic_mass": 74.921593141,
+    "valence_electrons": 5,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [3, 5],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 75, "exact_mass": 74.921593141, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 34,
+    "symbol": "Se",
+    "name": "Selenium",
+    "standard_atomic_weight": 78.971,
+    "monoisotopic_mass": 79.916521882,
+    "valence_electrons": 6,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [2, 4, 6],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 74, "exact_mass": 73.922475932, "abundance": 0.0086},
+      {"mass_number": 76, "exact_mass": 75.919213701, "abundance": 0.0923},
+      {"mass_number": 77, "exact_mass": 76.919914173, "abundance": 0.076},
+      {"mass_number": 78, "exact_mass": 77.917309277, "abundance": 0.2369},
+      {"mass_number": 80, "exact_mass": 79.916521882, "abundance": 0.498},
+      {"mass_number": 82, "exact_mass": 81.916699546, "abundance": 0.0882}
+    ]
+  },
+  {
+    "atomic_number": 35,
+    "symbol": "Br",
+    "name": "Bromine",
+    "standard_atomic_weight": 79.904,
+    "monoisotopic_mass": 78.918337682,
+    "valence_electrons": 7,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": true,
+    "is_heteroatom": true,
+    "neutral_valences": [1, 3, 5, 7],
+    "charged_valences": [
+      {"charge": -1, "valences": [0]},
+      {"charge": 1, "valences": [2]}
+    ],
+    "isotopes": [
+      {"mass_number": 79, "exact_mass": 78.918337682, "abundance": 0.5069},
+      {"mass_number": 81, "exact_mass": 80.916288217, "abundance": 0.4931}
+    ]
+  },
+  {
+    "atomic_number": 36,
+    "symbol": "Kr",
+    "name": "Krypton",
+    "standard_atomic_weight": 83.798,
+    "monoisotopic_mass": 83.91149772588,
+    "valence_electrons": 8,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 78, "exact_mass": 77.920366372, "abundance": 0.00355},
+      {"mass_number": 80, "exact_mass": 79.916378299, "abundance": 0.02286},
+      {"mass_number": 82, "exact_mass": 81.91348115251, "abundance": 0.11593},
+      {"mass_number": 83, "exact_mass": 82.914126515, "abundance": 0.115},
+      {"mass_number": 84, "exact_mass": 83.91149772588, "abundance": 0.56987},
+      {"mass_number": 86, "exact_mass": 85.91061062358, "abundance": 0.17279}
+    ]
+  },
+  {
+    "atomic_number": 37,
+    "symbol": "Rb",
+    "name": "Rubidium",
+    "standard_atomic_weight": 85.4678,
+    "monoisotopic_mass": 84.91178973492,
+    "valence_electrons": 1,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 85, "exact_mass": 84.91178973492, "abundance": 0.7217},
+      {"mass_number": 87, "exact_mass": 86.909180528, "abundance": 0.2783}
+    ]
+  },
+  {
+    "atomic_number": 38,
+    "symbol": "Sr",
+    "name": "Strontium",
+    "standard_atomic_weight": 87.62,
+    "monoisotopic_mass": 87.905612252,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 84, "exact_mass": 83.913419493, "abundance": 0.0056},
+      {"mass_number": 86, "exact_mass": 85.90926072355, "abundance": 0.0986},
+      {"mass_number": 87, "exact_mass": 86.90887749337, "abundance": 0.07},
+      {"mass_number": 88, "exact_mass": 87.905612252, "abundance": 0.8258}
+    ]
+  },
+  {
+    "atomic_number": 39,
+    "symbol": "Y",
+    "name": "Yttrium",
+    "standard_atomic_weight": 88.905838,
+    "monoisotopic_mass": 88.905838169,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 89, "exact_mass": 88.905838169, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 40,
+    "symbol": "Zr",
+    "name": "Zirconium",
+    "standard_atomic_weight": 91.222,
+    "monoisotopic_mass": 89.904698929,
+    "valence_electrons": 4,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 90, "exact_mass": 89.904698929, "abundance": 0.5147},
+      {"mass_number": 91, "exact_mass": 90.905640094, "abundance": 0.1123},
+      {"mass_number": 92, "exact_mass": 91.905035235, "abundance": 0.1716},
+      {"mass_number": 94, "exact_mass": 93.906312521, "abundance": 0.1736},
+      {"mass_number": 96, "exact_mass": 95.908277612, "abundance": 0.0278}
+    ]
+  },
+  {
+    "atomic_number": 41,
+    "symbol": "Nb",
+    "name": "Niobium",
+    "standard_atomic_weight": 92.90637,
+    "monoisotopic_mass": 92.90637309,
+    "valence_electrons": 5,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 93, "exact_mass": 92.90637309, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 42,
+    "symbol": "Mo",
+    "name": "Molybdenum",
+    "standard_atomic_weight": 95.95,
+    "monoisotopic_mass": 97.905403561,
+    "valence_electrons": 6,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 92, "exact_mass": 91.906807151, "abundance": 0.14649},
+      {"mass_number": 94, "exact_mass": 93.905083556, "abundance": 0.09187},
+      {"mass_number": 95, "exact_mass": 94.905837433, "abundance": 0.15873},
+      {"mass_number": 96, "exact_mass": 95.904674766, "abundance": 0.16673},
+      {"mass_number": 97, "exact_mass": 96.906016861, "abundance": 0.09582},
+      {"mass_number": 98, "exact_mass": 97.905403561, "abundance": 0.24292},
+      {"mass_number": 100, "exact_mass": 99.907468125, "abundance": 0.09744}
+    ]
+  },
+  {
+    "atomic_number": 43,
+    "symbol": "Tc",
+    "name": "Technetium",
+    "standard_atomic_weight": 97.0,
+    "monoisotopic_mass": 96.906365561,
+    "valence_electrons": 7,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 97, "exact_mass": 96.906365561, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 44,
+    "symbol": "Ru",
+    "name": "Ruthenium",
+    "standard_atomic_weight": 101.07,
+    "monoisotopic_mass": 101.904340499,
+    "valence_electrons": 8,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 96, "exact_mass": 95.907588979, "abundance": 0.0554},
+      {"mass_number": 98, "exact_mass": 97.905281533, "abundance": 0.0187},
+      {"mass_number": 99, "exact_mass": 98.905930471, "abundance": 0.1276},
+      {"mass_number": 100, "exact_mass": 99.904210646, "abundance": 0.126},
+      {"mass_number": 101, "exact_mass": 100.905573273, "abundance": 0.1706},
+      {"mass_number": 102, "exact_mass": 101.904340499, "abundance": 0.3155},
+      {"mass_number": 104, "exact_mass": 103.905424542, "abundance": 0.1862}
+    ]
+  },
+  {
+    "atomic_number": 45,
+    "symbol": "Rh",
+    "name": "Rhodium",
+    "standard_atomic_weight": 102.90549,
+    "monoisotopic_mass": 102.905494263,
+    "valence_electrons": 9,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 103, "exact_mass": 102.905494263, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 46,
+    "symbol": "Pd",
+    "name": "Palladium",
+    "standard_atomic_weight": 106.42,
+    "monoisotopic_mass": 105.903481047,
+    "valence_electrons": 10,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 102, "exact_mass": 101.90563249, "abundance": 0.0102},
+      {"mass_number": 104, "exact_mass": 103.904031391, "abundance": 0.1114},
+      {"mass_number": 105, "exact_mass": 104.905080267, "abundance": 0.2233},
+      {"mass_number": 106, "exact_mass": 105.903481047, "abundance": 0.2733},
+      {"mass_number": 108, "exact_mass": 107.903891999, "abundance": 0.2646},
+      {"mass_number": 110, "exact_mass": 109.905172951, "abundance": 0.1172}
+    ]
+  },
+  {
+    "atomic_number": 47,
+    "symbol": "Ag",
+    "name": "Silver",
+    "standard_atomic_weight": 107.8682,
+    "monoisotopic_mass": 106.90508863,
+    "valence_electrons": 11,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 107, "exact_mass": 106.90508863, "abundance": 0.51839},
+      {"mass_number": 109, "exact_mass": 108.904756334, "abundance": 0.48161}
+    ]
+  },
+  {
+    "atomic_number": 48,
+    "symbol": "Cd",
+    "name": "Cadmium",
+    "standard_atomic_weight": 112.414,
+    "monoisotopic_mass": 113.903364902,
+    "valence_electrons": 12,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 106, "exact_mass": 105.906460546, "abundance": 0.01245},
+      {"mass_number": 108, "exact_mass": 107.904183762, "abundance": 0.00888},
+      {"mass_number": 110, "exact_mass": 109.903007428, "abundance": 0.1247},
+      {"mass_number": 111, "exact_mass": 110.904183734, "abundance": 0.12795},
+      {"mass_number": 112, "exact_mass": 111.902763839, "abundance": 0.24109},
+      {"mass_number": 113, "exact_mass": 112.904408027, "abundance": 0.12227},
+      {"mass_number": 114, "exact_mass": 113.903364902, "abundance": 0.28754},
+      {"mass_number": 116, "exact_mass": 115.904763244, "abundance": 0.07512}
+    ]
+  },
+  {
+    "atomic_number": 49,
+    "symbol": "In",
+    "name": "Indium",
+    "standard_atomic_weight": 114.818,
+    "monoisotopic_mass": 114.90387877,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 113, "exact_mass": 112.904060414, "abundance": 0.04281},
+      {"mass_number": 115, "exact_mass": 114.90387877, "abundance": 0.95719}
+    ]
+  },
+  {
+    "atomic_number": 50,
+    "symbol": "Sn",
+    "name": "Tin",
+    "standard_atomic_weight": 118.71,
+    "monoisotopic_mass": 119.902202428,
+    "valence_electrons": 4,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 112, "exact_mass": 111.904824843, "abundance": 0.0097},
+      {"mass_number": 114, "exact_mass": 113.902780128, "abundance": 0.0066},
+      {"mass_number": 115, "exact_mass": 114.903344694, "abundance": 0.0034},
+      {"mass_number": 116, "exact_mass": 115.901742836, "abundance": 0.1454},
+      {"mass_number": 117, "exact_mass": 116.902954344, "abundance": 0.0768},
+      {"mass_number": 118, "exact_mass": 117.901606965, "abundance": 0.2422},
+      {"mass_number": 119, "exact_mass": 118.903311579, "abundance": 0.0859},
+      {"mass_number": 120, "exact_mass": 119.902202428, "abundance": 0.3258},
+      {"mass_number": 122, "exact_mass": 121.903445061, "abundance": 0.0463},
+      {"mass_number": 124, "exact_mass": 123.905279861, "abundance": 0.0579}
+    ]
+  },
+  {
+    "atomic_number": 51,
+    "symbol": "Sb",
+    "name": "Antimony",
+    "standard_atomic_weight": 121.76,
+    "monoisotopic_mass": 120.903810674,
+    "valence_electrons": 5,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [3, 5],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 121, "exact_mass": 120.903810674, "abundance": 0.5721},
+      {"mass_number": 123, "exact_mass": 122.904214592, "abundance": 0.4279}
+    ]
+  },
+  {
+    "atomic_number": 52,
+    "symbol": "Te",
+    "name": "Tellurium",
+    "standard_atomic_weight": 127.6,
+    "monoisotopic_mass": 129.906222743,
+    "valence_electrons": 6,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [2, 4, 6],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 120, "exact_mass": 119.90406537, "abundance": 0.0009},
+      {"mass_number": 122, "exact_mass": 121.903044009, "abundance": 0.0255},
+      {"mass_number": 123, "exact_mass": 122.904270322, "abundance": 0.0089},
+      {"mass_number": 124, "exact_mass": 123.90281764, "abundance": 0.0474},
+      {"mass_number": 125, "exact_mass": 124.904430477, "abundance": 0.0707},
+      {"mass_number": 126, "exact_mass": 125.903311443, "abundance": 0.1884},
+      {"mass_number": 128, "exact_mass": 127.904461238, "abundance": 0.3174},
+      {"mass_number": 130, "exact_mass": 129.906222743, "abundance": 0.3408}
+    ]
+  },
+  {
+    "atomic_number": 53,
+    "symbol": "I",
+    "name": "Iodine",
+    "standard_atomic_weight": 126.90447,
+    "monoisotopic_mass": 126.904472162,
+    "valence_electrons": 7,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": true,
+    "is_heteroatom": true,
+    "neutral_valences": [1, 3, 5, 7],
+    "charged_valences": [
+      {"charge": -1, "valences": [0, 2, 4]},
+      {"charge": 1, "valences": [2]}
+    ],
+    "isotopes": [
+      {"mass_number": 127, "exact_mass": 126.904472162, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 54,
+    "symbol": "Xe",
+    "name": "Xenon",
+    "standard_atomic_weight": 131.293,
+    "monoisotopic_mass": 131.90415508345,
+    "valence_electrons": 8,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0, 2, 4, 6],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 124, "exact_mass": 123.905884473, "abundance": 0.00095},
+      {"mass_number": 126, "exact_mass": 125.90429742, "abundance": 0.00089},
+      {"mass_number": 128, "exact_mass": 127.903530751, "abundance": 0.0191},
+      {"mass_number": 129, "exact_mass": 128.90478085541, "abundance": 0.26401},
+      {"mass_number": 130, "exact_mass": 129.903509345, "abundance": 0.04071},
+      {"mass_number": 131, "exact_mass": 130.905084127, "abundance": 0.21232},
+      {"mass_number": 132, "exact_mass": 131.90415508345, "abundance": 0.26909},
+      {"mass_number": 134, "exact_mass": 133.90539303, "abundance": 0.10436},
+      {"mass_number": 136, "exact_mass": 135.907214472, "abundance": 0.08857}
+    ]
+  },
+  {
+    "atomic_number": 55,
+    "symbol": "Cs",
+    "name": "Caesium",
+    "standard_atomic_weight": 132.90545196,
+    "monoisotopic_mass": 132.905451957,
+    "valence_electrons": 1,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 133, "exact_mass": 132.905451957, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 56,
+    "symbol": "Ba",
+    "name": "Barium",
+    "standard_atomic_weight": 137.327,
+    "monoisotopic_mass": 137.905247119,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 130, "exact_mass": 129.906326063, "abundance": 0.0011},
+      {"mass_number": 132, "exact_mass": 131.90506101, "abundance": 0.001},
+      {"mass_number": 134, "exact_mass": 133.904508307, "abundance": 0.0242},
+      {"mass_number": 135, "exact_mass": 134.905688508, "abundance": 0.0659},
+      {"mass_number": 136, "exact_mass": 135.904575862, "abundance": 0.0785},
+      {"mass_number": 137, "exact_mass": 136.905827268, "abundance": 0.1123},
+      {"mass_number": 138, "exact_mass": 137.905247119, "abundance": 0.717}
+    ]
+  },
+  {
+    "atomic_number": 57,
+    "symbol": "La",
+    "name": "Lanthanum",
+    "standard_atomic_weight": 138.90547,
+    "monoisotopic_mass": 138.906362871,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 138, "exact_mass": 137.907124099, "abundance": 0.0008881},
+      {"mass_number": 139, "exact_mass": 138.906362871, "abundance": 0.9991119}
+    ]
+  },
+  {
+    "atomic_number": 58,
+    "symbol": "Ce",
+    "name": "Cerium",
+    "standard_atomic_weight": 140.116,
+    "monoisotopic_mass": 139.905447793,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 136, "exact_mass": 135.907129318, "abundance": 0.00185},
+      {"mass_number": 138, "exact_mass": 137.905994236, "abundance": 0.00251},
+      {"mass_number": 140, "exact_mass": 139.905447793, "abundance": 0.8845},
+      {"mass_number": 142, "exact_mass": 141.909248768, "abundance": 0.11114}
+    ]
+  },
+  {
+    "atomic_number": 59,
+    "symbol": "Pr",
+    "name": "Praseodymium",
+    "standard_atomic_weight": 140.90766,
+    "monoisotopic_mass": 140.907658555,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 141, "exact_mass": 140.907658555, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 60,
+    "symbol": "Nd",
+    "name": "Neodymium",
+    "standard_atomic_weight": 144.242,
+    "monoisotopic_mass": 141.907727129,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 142, "exact_mass": 141.907727129, "abundance": 0.27152},
+      {"mass_number": 143, "exact_mass": 142.909818118, "abundance": 0.12174},
+      {"mass_number": 144, "exact_mass": 143.9100911, "abundance": 0.23798},
+      {"mass_number": 145, "exact_mass": 144.912577489, "abundance": 0.08293},
+      {"mass_number": 146, "exact_mass": 145.913120802, "abundance": 0.17189},
+      {"mass_number": 148, "exact_mass": 147.916897559, "abundance": 0.05756},
+      {"mass_number": 150, "exact_mass": 149.920899106, "abundance": 0.05638}
+    ]
+  },
+  {
+    "atomic_number": 61,
+    "symbol": "Pm",
+    "name": "Promethium",
+    "standard_atomic_weight": 145.0,
+    "monoisotopic_mass": 144.912753985,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 145, "exact_mass": 144.912753985, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 62,
+    "symbol": "Sm",
+    "name": "Samarium",
+    "standard_atomic_weight": 150.36,
+    "monoisotopic_mass": 151.919737459,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 144, "exact_mass": 143.9120045, "abundance": 0.0308},
+      {"mass_number": 147, "exact_mass": 146.914902426, "abundance": 0.15},
+      {"mass_number": 148, "exact_mass": 147.914827312, "abundance": 0.1125},
+      {"mass_number": 149, "exact_mass": 148.91718907, "abundance": 0.1382},
+      {"mass_number": 150, "exact_mass": 149.91727983, "abundance": 0.0737},
+      {"mass_number": 152, "exact_mass": 151.919737459, "abundance": 0.2674},
+      {"mass_number": 154, "exact_mass": 153.922214859, "abundance": 0.2274}
+    ]
+  },
+  {
+    "atomic_number": 63,
+    "symbol": "Eu",
+    "name": "Europium",
+    "standard_atomic_weight": 151.964,
+    "monoisotopic_mass": 152.921234862,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 151, "exact_mass": 150.919854668, "abundance": 0.4781},
+      {"mass_number": 153, "exact_mass": 152.921234862, "abundance": 0.5219}
+    ]
+  },
+  {
+    "atomic_number": 64,
+    "symbol": "Gd",
+    "name": "Gadolinium",
+    "standard_atomic_weight": 157.249,
+    "monoisotopic_mass": 157.924110106,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 152, "exact_mass": 151.919797244, "abundance": 0.00204},
+      {"mass_number": 154, "exact_mass": 153.920871828, "abundance": 0.02187},
+      {"mass_number": 155, "exact_mass": 154.922628233, "abundance": 0.14828},
+      {"mass_number": 156, "exact_mass": 155.922129002, "abundance": 0.20493},
+      {"mass_number": 157, "exact_mass": 156.923966327, "abundance": 0.15657},
+      {"mass_number": 158, "exact_mass": 157.924110106, "abundance": 0.2482},
+      {"mass_number": 160, "exact_mass": 159.92706023, "abundance": 0.21811}
+    ]
+  },
+  {
+    "atomic_number": 65,
+    "symbol": "Tb",
+    "name": "Terbium",
+    "standard_atomic_weight": 158.925354,
+    "monoisotopic_mass": 158.92535288,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 159, "exact_mass": 158.92535288, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 66,
+    "symbol": "Dy",
+    "name": "Dysprosium",
+    "standard_atomic_weight": 162.5,
+    "monoisotopic_mass": 163.929180497,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 156, "exact_mass": 155.924282474, "abundance": 0.00056},
+      {"mass_number": 158, "exact_mass": 157.924414383, "abundance": 0.00095},
+      {"mass_number": 160, "exact_mass": 159.925203251, "abundance": 0.02329},
+      {"mass_number": 161, "exact_mass": 160.926939099, "abundance": 0.18889},
+      {"mass_number": 162, "exact_mass": 161.926804183, "abundance": 0.25475},
+      {"mass_number": 163, "exact_mass": 162.928736899, "abundance": 0.24896},
+      {"mass_number": 164, "exact_mass": 163.929180497, "abundance": 0.2826}
+    ]
+  },
+  {
+    "atomic_number": 67,
+    "symbol": "Ho",
+    "name": "Holmium",
+    "standard_atomic_weight": 164.930329,
+    "monoisotopic_mass": 164.930328843,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 165, "exact_mass": 164.930328843, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 68,
+    "symbol": "Er",
+    "name": "Erbium",
+    "standard_atomic_weight": 167.259,
+    "monoisotopic_mass": 165.930300727,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 162, "exact_mass": 161.928786975, "abundance": 0.00139},
+      {"mass_number": 164, "exact_mass": 163.929207416, "abundance": 0.01601},
+      {"mass_number": 166, "exact_mass": 165.930300727, "abundance": 0.33503},
+      {"mass_number": 167, "exact_mass": 166.932055851, "abundance": 0.22869},
+      {"mass_number": 168, "exact_mass": 167.932377939, "abundance": 0.26978},
+      {"mass_number": 170, "exact_mass": 169.93547265, "abundance": 0.1491}
+    ]
+  },
+  {
+    "atomic_number": 69,
+    "symbol": "Tm",
+    "name": "Thulium",
+    "standard_atomic_weight": 168.934219,
+    "monoisotopic_mass": 168.934218869,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 169, "exact_mass": 168.934218869, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 70,
+    "symbol": "Yb",
+    "name": "Ytterbium",
+    "standard_atomic_weight": 173.045,
+    "monoisotopic_mass": 173.938867544,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 168, "exact_mass": 167.933890942, "abundance": 0.00126},
+      {"mass_number": 170, "exact_mass": 169.934767239, "abundance": 0.03023},
+      {"mass_number": 171, "exact_mass": 170.936331512, "abundance": 0.14216},
+      {"mass_number": 172, "exact_mass": 171.936386657, "abundance": 0.21754},
+      {"mass_number": 173, "exact_mass": 172.93821621, "abundance": 0.16098},
+      {"mass_number": 174, "exact_mass": 173.938867544, "abundance": 0.31896},
+      {"mass_number": 176, "exact_mass": 175.942574703, "abundance": 0.12887}
+    ]
+  },
+  {
+    "atomic_number": 71,
+    "symbol": "Lu",
+    "name": "Lutetium",
+    "standard_atomic_weight": 174.96669,
+    "monoisotopic_mass": 174.940776628,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 175, "exact_mass": 174.940776628, "abundance": 0.97414},
+      {"mass_number": 176, "exact_mass": 175.942691138, "abundance": 0.02586}
+    ]
+  },
+  {
+    "atomic_number": 72,
+    "symbol": "Hf",
+    "name": "Hafnium",
+    "standard_atomic_weight": 178.486,
+    "monoisotopic_mass": 179.946559215,
+    "valence_electrons": 4,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 174, "exact_mass": 173.940048705, "abundance": 0.001609823},
+      {"mass_number": 176, "exact_mass": 175.94141021, "abundance": 0.052394237},
+      {"mass_number": 177, "exact_mass": 176.94322985, "abundance": 0.185779564},
+      {"mass_number": 178, "exact_mass": 177.943707993, "abundance": 0.272769995},
+      {"mass_number": 179, "exact_mass": 178.945825377, "abundance": 0.136285009},
+      {"mass_number": 180, "exact_mass": 179.946559215, "abundance": 0.351161372}
+    ]
+  },
+  {
+    "atomic_number": 73,
+    "symbol": "Ta",
+    "name": "Tantalum",
+    "standard_atomic_weight": 180.94788,
+    "monoisotopic_mass": 180.947998094,
+    "valence_electrons": 5,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 180, "exact_mass": 179.9475481, "abundance": 0.0001176},
+      {"mass_number": 181, "exact_mass": 180.947998094, "abundance": 0.9998824}
+    ]
+  },
+  {
+    "atomic_number": 74,
+    "symbol": "W",
+    "name": "Tungsten",
+    "standard_atomic_weight": 183.84,
+    "monoisotopic_mass": 183.950933148,
+    "valence_electrons": 6,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 180, "exact_mass": 179.946713004, "abundance": 0.0012},
+      {"mass_number": 182, "exact_mass": 181.948205602, "abundance": 0.265},
+      {"mass_number": 183, "exact_mass": 182.950224381, "abundance": 0.1431},
+      {"mass_number": 184, "exact_mass": 183.950933148, "abundance": 0.3064},
+      {"mass_number": 186, "exact_mass": 185.954365136, "abundance": 0.2843}
+    ]
+  },
+  {
+    "atomic_number": 75,
+    "symbol": "Re",
+    "name": "Rhenium",
+    "standard_atomic_weight": 186.207,
+    "monoisotopic_mass": 186.955752236,
+    "valence_electrons": 7,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 185, "exact_mass": 184.952958304, "abundance": 0.374},
+      {"mass_number": 187, "exact_mass": 186.955752236, "abundance": 0.626}
+    ]
+  },
+  {
+    "atomic_number": 76,
+    "symbol": "Os",
+    "name": "Osmium",
+    "standard_atomic_weight": 190.23,
+    "monoisotopic_mass": 191.961478762,
+    "valence_electrons": 8,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 184, "exact_mass": 183.952492901, "abundance": 0.0002},
+      {"mass_number": 186, "exact_mass": 185.953837581, "abundance": 0.0159},
+      {"mass_number": 187, "exact_mass": 186.955749585, "abundance": 0.0196},
+      {"mass_number": 188, "exact_mass": 187.955837309, "abundance": 0.1324},
+      {"mass_number": 189, "exact_mass": 188.958145972, "abundance": 0.1615},
+      {"mass_number": 190, "exact_mass": 189.958445467, "abundance": 0.2626},
+      {"mass_number": 192, "exact_mass": 191.961478762, "abundance": 0.4078}
+    ]
+  },
+  {
+    "atomic_number": 77,
+    "symbol": "Ir",
+    "name": "Iridium",
+    "standard_atomic_weight": 192.217,
+    "monoisotopic_mass": 192.96292378,
+    "valence_electrons": 9,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 191, "exact_mass": 190.960591482, "abundance": 0.3723},
+      {"mass_number": 193, "exact_mass": 192.96292378, "abundance": 0.6277}
+    ]
+  },
+  {
+    "atomic_number": 78,
+    "symbol": "Pt",
+    "name": "Platinum",
+    "standard_atomic_weight": 195.084,
+    "monoisotopic_mass": 194.964794346,
+    "valence_electrons": 10,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 190, "exact_mass": 189.959949841, "abundance": 0.00012},
+      {"mass_number": 192, "exact_mass": 191.961042844, "abundance": 0.00782},
+      {"mass_number": 194, "exact_mass": 193.962683518, "abundance": 0.32864},
+      {"mass_number": 195, "exact_mass": 194.964794346, "abundance": 0.33775},
+      {"mass_number": 196, "exact_mass": 195.96495467, "abundance": 0.25211},
+      {"mass_number": 198, "exact_mass": 197.967897177, "abundance": 0.07356}
+    ]
+  },
+  {
+    "atomic_number": 79,
+    "symbol": "Au",
+    "name": "Gold",
+    "standard_atomic_weight": 196.96657,
+    "monoisotopic_mass": 196.966570111,
+    "valence_electrons": 11,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 197, "exact_mass": 196.966570111, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 80,
+    "symbol": "Hg",
+    "name": "Mercury",
+    "standard_atomic_weight": 200.592,
+    "monoisotopic_mass": 201.970643457,
+    "valence_electrons": 12,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 196, "exact_mass": 195.965834044, "abundance": 0.0015},
+      {"mass_number": 198, "exact_mass": 197.966769152, "abundance": 0.1004},
+      {"mass_number": 199, "exact_mass": 198.968280905, "abundance": 0.1694},
+      {"mass_number": 200, "exact_mass": 199.968326853, "abundance": 0.2314},
+      {"mass_number": 201, "exact_mass": 200.970302718, "abundance": 0.1317},
+      {"mass_number": 202, "exact_mass": 201.970643457, "abundance": 0.2974},
+      {"mass_number": 204, "exact_mass": 203.973494067, "abundance": 0.0682}
+    ]
+  },
+  {
+    "atomic_number": 81,
+    "symbol": "Tl",
+    "name": "Thallium",
+    "standard_atomic_weight": 204.38,
+    "monoisotopic_mass": 204.974425742,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 203, "exact_mass": 202.972342522, "abundance": 0.2952},
+      {"mass_number": 205, "exact_mass": 204.974425742, "abundance": 0.7048}
+    ]
+  },
+  {
+    "atomic_number": 82,
+    "symbol": "Pb",
+    "name": "Lead",
+    "standard_atomic_weight": 207.2,
+    "monoisotopic_mass": 207.976650496,
+    "valence_electrons": 4,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 204, "exact_mass": 203.973041991, "abundance": 0.014},
+      {"mass_number": 206, "exact_mass": 205.974463707, "abundance": 0.241},
+      {"mass_number": 207, "exact_mass": 206.975895314, "abundance": 0.221},
+      {"mass_number": 208, "exact_mass": 207.976650496, "abundance": 0.524}
+    ]
+  },
+  {
+    "atomic_number": 83,
+    "symbol": "Bi",
+    "name": "Bismuth",
+    "standard_atomic_weight": 208.9804,
+    "monoisotopic_mass": 208.980397707,
+    "valence_electrons": 5,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 209, "exact_mass": 208.980397707, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 84,
+    "symbol": "Po",
+    "name": "Polonium",
+    "standard_atomic_weight": 209.0,
+    "monoisotopic_mass": 208.982428856,
+    "valence_electrons": 6,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 209, "exact_mass": 208.982428856, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 85,
+    "symbol": "At",
+    "name": "Astatine",
+    "standard_atomic_weight": 210.0,
+    "monoisotopic_mass": 209.987145921,
+    "valence_electrons": 7,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": true,
+    "is_heteroatom": true,
+    "neutral_valences": [1, 3, 5, 7],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 210, "exact_mass": 209.987145921, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 86,
+    "symbol": "Rn",
+    "name": "Radon",
+    "standard_atomic_weight": 222.0,
+    "monoisotopic_mass": 222.017574681,
+    "valence_electrons": 8,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 222, "exact_mass": 222.017574681, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 87,
+    "symbol": "Fr",
+    "name": "Francium",
+    "standard_atomic_weight": 223.0,
+    "monoisotopic_mass": 223.019734,
+    "valence_electrons": 1,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 223, "exact_mass": 223.019734, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 88,
+    "symbol": "Ra",
+    "name": "Radium",
+    "standard_atomic_weight": 226.0,
+    "monoisotopic_mass": 226.025406849,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 226, "exact_mass": 226.025406849, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 89,
+    "symbol": "Ac",
+    "name": "Actinium",
+    "standard_atomic_weight": 227.0,
+    "monoisotopic_mass": 227.027750353,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 227, "exact_mass": 227.027750353, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 90,
+    "symbol": "Th",
+    "name": "Thorium",
+    "standard_atomic_weight": 232.0377,
+    "monoisotopic_mass": 232.038055093,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 230, "exact_mass": 230.033130914, "abundance": 0.0002},
+      {"mass_number": 232, "exact_mass": 232.038055093, "abundance": 0.9998}
+    ]
+  },
+  {
+    "atomic_number": 91,
+    "symbol": "Pa",
+    "name": "Protactinium",
+    "standard_atomic_weight": 231.03588,
+    "monoisotopic_mass": 231.035882147,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 231, "exact_mass": 231.035882147, "abundance": 1.0}
+    ]
+  },
+  {
+    "atomic_number": 92,
+    "symbol": "U",
+    "name": "Uranium",
+    "standard_atomic_weight": 238.02891,
+    "monoisotopic_mass": 238.050787621,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 234, "exact_mass": 234.040950451, "abundance": 5.4e-05},
+      {"mass_number": 235, "exact_mass": 235.043928361, "abundance": 0.007204},
+      {"mass_number": 238, "exact_mass": 238.050787621, "abundance": 0.992742}
+    ]
+  },
+  {
+    "atomic_number": 93,
+    "symbol": "Np",
+    "name": "Neptunium",
+    "standard_atomic_weight": 237.0,
+    "monoisotopic_mass": 237.048170413,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 237, "exact_mass": 237.048170413, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 94,
+    "symbol": "Pu",
+    "name": "Plutonium",
+    "standard_atomic_weight": 244.0,
+    "monoisotopic_mass": 244.064191959,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 244, "exact_mass": 244.064191959, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 95,
+    "symbol": "Am",
+    "name": "Americium",
+    "standard_atomic_weight": 243.0,
+    "monoisotopic_mass": 243.06138148,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 243, "exact_mass": 243.06138148, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 96,
+    "symbol": "Cm",
+    "name": "Curium",
+    "standard_atomic_weight": 247.0,
+    "monoisotopic_mass": 247.070348878,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 247, "exact_mass": 247.070348878, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 97,
+    "symbol": "Bk",
+    "name": "Berkelium",
+    "standard_atomic_weight": 247.0,
+    "monoisotopic_mass": 247.07030748,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 247, "exact_mass": 247.07030748, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 98,
+    "symbol": "Cf",
+    "name": "Californium",
+    "standard_atomic_weight": 251.0,
+    "monoisotopic_mass": 251.079583372,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 251, "exact_mass": 251.079583372, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 99,
+    "symbol": "Es",
+    "name": "Einsteinium",
+    "standard_atomic_weight": 252.0,
+    "monoisotopic_mass": 252.08292378,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 252, "exact_mass": 252.08292378, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 100,
+    "symbol": "Fm",
+    "name": "Fermium",
+    "standard_atomic_weight": 257.0,
+    "monoisotopic_mass": 257.095092876,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 257, "exact_mass": 257.095092876, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 101,
+    "symbol": "Md",
+    "name": "Mendelevium",
+    "standard_atomic_weight": 258.0,
+    "monoisotopic_mass": 258.09843432,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 258, "exact_mass": 258.09843432, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 102,
+    "symbol": "No",
+    "name": "Nobelium",
+    "standard_atomic_weight": 259.0,
+    "monoisotopic_mass": 259.100994566,
+    "valence_electrons": 2,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 259, "exact_mass": 259.100994566, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 103,
+    "symbol": "Lr",
+    "name": "Lawrencium",
+    "standard_atomic_weight": 266.0,
+    "monoisotopic_mass": 266.119874,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 266, "exact_mass": 266.119874, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 104,
+    "symbol": "Rf",
+    "name": "Rutherfordium",
+    "standard_atomic_weight": 267.0,
+    "monoisotopic_mass": 267.121783,
+    "valence_electrons": 4,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 267, "exact_mass": 267.121783, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 105,
+    "symbol": "Db",
+    "name": "Dubnium",
+    "standard_atomic_weight": 268.0,
+    "monoisotopic_mass": 268.125774,
+    "valence_electrons": 5,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 268, "exact_mass": 268.125774, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 106,
+    "symbol": "Sg",
+    "name": "Seaborgium",
+    "standard_atomic_weight": 269.0,
+    "monoisotopic_mass": 269.128453,
+    "valence_electrons": 6,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 269, "exact_mass": 269.128453, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 107,
+    "symbol": "Bh",
+    "name": "Bohrium",
+    "standard_atomic_weight": 270.0,
+    "monoisotopic_mass": 270.133432,
+    "valence_electrons": 7,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 270, "exact_mass": 270.133432, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 108,
+    "symbol": "Hs",
+    "name": "Hassium",
+    "standard_atomic_weight": 271.0,
+    "monoisotopic_mass": 271.137063,
+    "valence_electrons": 8,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 271, "exact_mass": 271.137063, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 109,
+    "symbol": "Mt",
+    "name": "Meitnerium",
+    "standard_atomic_weight": 276.0,
+    "monoisotopic_mass": 276.15187,
+    "valence_electrons": 9,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 276, "exact_mass": 276.15187, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 110,
+    "symbol": "Ds",
+    "name": "Darmstadtium",
+    "standard_atomic_weight": 281.0,
+    "monoisotopic_mass": 281.164429,
+    "valence_electrons": 10,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 281, "exact_mass": 281.164429, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 111,
+    "symbol": "Rg",
+    "name": "Roentgenium",
+    "standard_atomic_weight": 282.0,
+    "monoisotopic_mass": 282.169708,
+    "valence_electrons": 11,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 282, "exact_mass": 282.169708, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 112,
+    "symbol": "Cn",
+    "name": "Copernicium",
+    "standard_atomic_weight": 286.0,
+    "monoisotopic_mass": 286.178677,
+    "valence_electrons": 12,
+    "is_metal": true,
+    "is_transition_metal": true,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 286, "exact_mass": 286.178677, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 113,
+    "symbol": "Nh",
+    "name": "Nihonium",
+    "standard_atomic_weight": 286.0,
+    "monoisotopic_mass": 286.182821,
+    "valence_electrons": 3,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 286, "exact_mass": 286.182821, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 114,
+    "symbol": "Fl",
+    "name": "Flerovium",
+    "standard_atomic_weight": 291.0,
+    "monoisotopic_mass": 291.194762,
+    "valence_electrons": 4,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 291, "exact_mass": 291.194762, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 115,
+    "symbol": "Mc",
+    "name": "Moscovium",
+    "standard_atomic_weight": 286.0,
+    "monoisotopic_mass": 286.190124,
+    "valence_electrons": 5,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 286, "exact_mass": 286.190124, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 116,
+    "symbol": "Lv",
+    "name": "Livermorium",
+    "standard_atomic_weight": 293.0,
+    "monoisotopic_mass": 293.204529,
+    "valence_electrons": 6,
+    "is_metal": true,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 293, "exact_mass": 293.204529, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 117,
+    "symbol": "Ts",
+    "name": "Tennessine",
+    "standard_atomic_weight": 294.0,
+    "monoisotopic_mass": 294.211205,
+    "valence_electrons": 7,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [1],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 294, "exact_mass": 294.211205, "abundance": 0.0}
+    ]
+  },
+  {
+    "atomic_number": 118,
+    "symbol": "Og",
+    "name": "Oganesson",
+    "standard_atomic_weight": 295.0,
+    "monoisotopic_mass": 295.216107,
+    "valence_electrons": 8,
+    "is_metal": false,
+    "is_transition_metal": false,
+    "is_halogen": false,
+    "is_heteroatom": true,
+    "neutral_valences": [0],
+    "charged_valences": [],
+    "isotopes": [
+      {"mass_number": 295, "exact_mass": 295.216107, "abundance": 0.0}
+    ]
+  }
+]

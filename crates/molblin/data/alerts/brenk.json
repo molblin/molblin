@@ -1,0 +1,737 @@
+[
+  {
+    "catalog": "BRENK",
+    "name": ">_2_ester_groups",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C(=O)O[C,H1].C(=O)O[C,H1].C(=O)O[C,H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "2-halo_pyridine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "n1c([F,Cl,Br,I])cccc1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "acid_halide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C(=O)[Cl,Br,I,F]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "acyclic_C=C-O",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C=[C&!R]O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "acyl_cyanide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N#CC=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "acyl_hydrazine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C(=O)N[N&H2]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "aldehyde",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&H1]=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Aliphatic_long_chain",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[R0&D2][R0&D2][R0&D2][R0&D2]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "alkyl_halide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&X4][Cl,Br,I]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "amidotetrazole",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1nnnn1C=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "aniline",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1cc([N&H2])ccc1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "azepane",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&H2&R2]1N[C&H2&R2][C&H2&R2][C&H2&R2][C&H2&R2][C&H2&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Azido_group",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N=[N&+]=[N&-]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Azo_group",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N#N"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "azocane",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&H2&R2]1N[C&H2&R2][C&H2&R2][C&H2&R2][C&H2&R2][C&H2&R2][C&H2&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "benzidine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[c&R2]1[c&R2][c&R2]([N&v3&X3,N&v4&X4])[c&R2][c&R2][c&R2]1[c&R2]1[c&R2][c&R2][c&R2]([N&v3&X3,N&v4&X4])[c&R2][c&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "beta-keto/anhydride",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C,c](=O)[C&X4,C&R0&X3,O][C,c]=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "biotin_analogue",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C12C(NC(N1)=O)CSC2"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Carbo_cation/anion",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&+,c&+,C&-,c&-]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "catechol",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1c([O&H1])c([O&H1,N&H2,N&H1])ccc1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "charged_oxygen_or_sulfur_atoms",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[O&+,o&+,S&+,s&+]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "chinone_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C1(=[O,N])C=CC(=[O,N])C=C1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "chinone_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C1(=[O,N])C(=[O,N])C=CC=C1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "conjugated_nitrile_group",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C=[C&!R]C#N"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "crown_ether",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[O&R2,N&R2]@[C&R2]@[C&R2]@[O&R2,N&R2]@[C&R2]@[C&R2]@[O&R2,N&R2]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cumarine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1ccc2c(c1)ccc(=O)o2"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cyanamide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N[C&H2]C#N"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cyanate_/aminonitrile_/thiocyanate",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[N,O,S]C#N"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cyanohydrins",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N#CC[O&H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cycloheptane_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&R2]1[C&R2][C&R2][C&R2][C&R2][C&R2][C&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cycloheptane_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&R2]1[C&R2][C&R2]cc[C&R2][C&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cyclooctane_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&R2]1[C&R2][C&R2][C&R2][C&R2][C&R2][C&R2][C&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "cyclooctane_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&R2]1[C&R2][C&R2]cc[C&R2][C&R2][C&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "diaminobenzene_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[c&R2]1[c&R2]c([N&+0&X3&R0,n&X3&R0])c([N&+0&X3&R0,n&X3&R0])[c&R2][c&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "diaminobenzene_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[c&R2]1[c&R2]c([N&+0&X3&R0,n&X3&R0])[c&R2]c([N&+0&X3&R0,n&X3&R0])[c&R2]1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "diaminobenzene_3",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[c&R2]1[c&R2]c([N&+0&X3&R0,n&X3&R0])[c&R2][c&R2]c1[N&+0&X3&R0,n&X3&R0]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "diazo_group",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[N&!R]=[N&!R]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "diketo_group",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C,c](=O)[C,c]=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "disulphide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "SS"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "enamine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&X2&R0][N&X3&R0]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "ester_of_HOBT",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C(=O)Onnn"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "four_member_lactones",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C1(=O)OCC1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "halogenated_ring_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1cc([Cl,Br,I,F])cc([Cl,Br,I,F])c1[Cl,Br,I,F]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "halogenated_ring_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1ccc([Cl,Br,I,F])c([Cl,Br,I,F])c1[Cl,Br,I,F]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "heavy_metal",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[#80,#26,#33,#51,#30,#34,se,#52,B,#14]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "het-C-het_not_in_ring",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[N&X3&R0,N&X4&R0,O&R0,S&X2&R0][C&X4][N&X3&R0,N&X4&R0,O&R0,S&X2&R0]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "hydantoin",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C1NC(=O)NC1=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "hydrazine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N[N&H2]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "hydroquinone",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[O&H1]c1ccc([O&H1,N&H2,N&H1])cc1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "hydroxamic_acid",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C(=O)N[O&H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "imine_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C=[N&!R]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "imine_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N=[C&R0][N,n,O,S]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "iodine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "I"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "isocyanate",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "N=C=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "isolated_alkene",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[$([C&H2]),$([C&H1][C&X4]),$(C([C&X4])[C&X4])]=[$([C&H2]),$([C&H1][C&X4]),$(C([C&X4])[C&X4])]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "ketene",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C=C=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "methylidene-1,3-dithiole",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "S1C=CSC1=S"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Michael_acceptor_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C=&!@CC=[O,S]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Michael_acceptor_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[$([C&H1]),$(CC)]#CC(=O)[C,c]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Michael_acceptor_3",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[$([C&H1]),$(CC)]#CS(=O)(=O)[C,c]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Michael_acceptor_4",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C=C(C=O)C=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Michael_acceptor_5",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[$([C&H1]),$(CC)]#CC(=O)O[C,c]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "N_oxide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[N&X2,n&X3][O&X1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "N-acyl-2-amino-5-mercapto-1,3,4-_thiadiazole",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "s1c(S)nnc1NC=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "N-C-halo",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "NC[F,Cl,Br,I]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "N-halo",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[N&X3,N&X4][F,Cl,Br,I]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "N-hydroxyl_pyridine",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "n[O&H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "nitro_group",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[N&+](=O)[O&-]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "N-nitroso",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[#7]-N=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "oxime_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C,c]=N[O&H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "oxime_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C,c]=NOC=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Oxygen-nitrogen_single_bond",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[O&R0,N&R0][O&R0,N&R0]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Perfluorinated_chain",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&X4](F)(F)[C&X4](F)F"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "peroxide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "OO"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "phenol_ester",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1ccccc1OC(=O)[#6]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "phenyl_carbonate",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1ccccc1OC(=O)O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "phosphor",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "P"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "phthalimide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[c&R,C&R]~C(=O)NC(=O)~[c&R,C&R]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Polycyclic_aromatic_hydrocarbon_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "a1aa2a3a(a1)A=AA=A3=AA=A2"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Polycyclic_aromatic_hydrocarbon_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "a12aa3a(aa1aaaa2)aaaa3"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Polycyclic_aromatic_hydrocarbon_3",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "a12a(a3a(aa1)aaaa3)aaaa2"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "polyene",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C&R0]=[C&R0][C&R0]=[C&R0]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "quaternary_nitrogen_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[s,S,c,C,n,N,o,O]~[n&X3&+,N&X3&+](~[s,S,c,C,n,N])~[s,S,c,C,n,N]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "quaternary_nitrogen_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[s,S,c,C,n,N,o,O]~[n&+,N&+](~[s,S,c,C,n,N,o,O])(~[s,S,c,C,n,N,o,O])~[s,S,c,C,n,N,o,O]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "quaternary_nitrogen_3",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "*=[N&+]=*"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "saponine_derivative",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "O1CCCCC1OC1CCC2CCCCC2C1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "silicon_halogen",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[#14][F,Cl,Br,I]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "stilbene",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c1ccccc1C=Cc1ccccc1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "sulfinic_acid",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[S&X3](=O)[O&-,O&H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Sulfonic_acid_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C,c]S(=O)(=O)O[C,c]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Sulfonic_acid_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "S(=O)(=O)[O&-,O&H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "sulfonyl_cyanide",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "S(=O)(=O)C#N"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "sulfur_oxygen_single_bond",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[S&X2]O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "sulphate",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "OS(=O)(=O)[O&-]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "sulphur_nitrogen_single_bond",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[S&X2&H0]N"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Thiobenzothiazole_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c12ccccc1SC(S)=N2"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "thiobenzothiazole_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "c12ccccc1SC(=S)N2"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Thiocarbonyl_group",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[C,c]=S"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "thioester",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "SC=O"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "thiol_1",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[S&-]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "thiol_2",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[S&H1]"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "Three-membered_heterocycle",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "*1[O,S,N]*1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "triflate",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "OS(=O)(=O)C(F)(F)F"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "triphenyl_methyl-silyl",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "[#14&R0,C&R0](c1ccccc1)(c1ccccc1)c1ccccc1"
+  },
+  {
+    "catalog": "BRENK",
+    "name": "triple_bond",
+    "description": "unwanted functionality due to potential tox reasons or unfavourable pharmacokinetic properties",
+    "reference": "Brenk R et al. Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444. doi:10.1002/cmdc.200700139.",
+    "smarts": "C#C"
+  }
+]

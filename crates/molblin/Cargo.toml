@@ -1,0 +1,31 @@
+[package]
+name = "molblin"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Pure-Rust, WASM-portable cheminformatics library: SMILES/SMARTS, MOL/SDF/RXN, 2D layout, CIP stereo, standardization, descriptors, alerts, fingerprints, clustering, and SVG/PNG depiction"
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+documentation = "https://docs.rs/molblin"
+readme = "README.md"
+keywords = ["chemistry", "cheminformatics", "smiles", "smarts", "rdkit"]
+categories = ["science", "algorithms", "wasm"]
+
+[features]
+default = []
+png = ["dep:fontdb", "dep:png", "dep:resvg", "dep:tiny-skia", "dep:usvg"]
+
+[dependencies]
+serde.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+thiserror.workspace = true
+fontdb = { version = "0.24", optional = true }
+png = { version = "0.18", optional = true }
+resvg = { version = "0.49", optional = true }
+tiny-skia = { version = "0.12", optional = true }
+usvg = { version = "0.49", optional = true }
+
+[lints.cargo]
+# The repository landing page is also the project homepage.
+redundant_homepage = "allow"

@@ -1,0 +1,387 @@
+[
+  {
+    "catalog": "PAINS_B",
+    "name": "thiaz_ene_A(128)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(=,:[#6;!H0,$([#6]-[#6&!H0&!H1]),$([#6]-[#6]=[#8])]-,:[#16]-,:[#6](-,:[#7;!H0,$([#7]-[#6&!H0]),$([#7]-[#6]:[#6])]-,:1)=[#7&!R])-[$([#6&!H0&!H1]),$([#6]:[#6])]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "pyrrole_A(118)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "n1(-[#6]2:[!#1]:[#6]:[#6]:[#6]:[#6]:2)c(c[c&!H0]c1-[#6&X4])-[#6&X4]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "catechol_A(92)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1:c:c(:c(:c:c:1)-[#8&!H0])-[#8&!H0]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_five_het_B(90)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(=[#6])-[#6](-[#7]=[#6]-[#16]-1)=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "imine_one_fives(89)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1=[!#1]-[!#6&!#1]-[#6](-[#6]-1=[!#6&!#1&!R])=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_five_het_C(85)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(-[#6](-[#6]=[#6]-[!#6&!#1]-1)=[#6])=[!#6&!#1]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "hzone_pipzn(79)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]-[#7]1-[#6&!H0&!H1]-[#6&!H0&!H1]-[#7](-[#6&!H0&!H1]-[#6&!H0&!H1]-1)-[#7]=[#6&!H0]-[#6]:[!#1]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "keto_keto_beta_A(68)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c12:c(:c:c:c:c:1)-[#6](=[#8])-[#6&X4]-[#6]-2=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "hzone_pyrrol(64)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "n1(-[#6])[c&!H0][c&!H0][c&!H0]c1-[#6]=[#7]-[#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_one_ene_A(57)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]=&!@[#6](-[!#1])-&@[#6](=&!@[!#6&!#1])-&@[#6](=&!@[#6])-[!#1]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "cyano_ene_amine_A(56)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6](-[#6]#[#7])(-[#6]#[#7])-[#6](-[#7&!H0&!H1])=[#6]-[#6]#[#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_five_one_A(55)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c12:c(:c:c:c:c:1)-[#6](=[#8])-[#6](=[#6])-[#6]-2=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "cyano_pyridone_A(54)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(=,:[!#1]-,:[!#1]=,:[!#1]-,:[#7&!H0]-,:[#6]-,:1=[#16])-[#6]#[#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "anil_alk_ene(51)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1:c:c2:c(:c:c:1)-[#6]1-[#6](-[#6]-[#7]-2)-[#6]-[#6]=[#6]-1"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "amino_acridine_A(46)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1:c2:c(:c:c:c:1):n:c1:c(:c:2-[#7]):c:c:c:c:1"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_five_het_D(46)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(=[#6])-[#6](=[#8])-[#7]-[#7]-[#6]-1=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "thiophene_amino_Aa(45)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7&!H0&!H1]-c1:c(:c(:c(:s:1)-[!#1])-[!#1])-[#6]=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_five_het_E(44)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7]-[#6]=&!@[#6]1-[#6](=[#8])-c2:c:c:c:c:c:2-[!#6&!#1]-1"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "sulfonamide_A(43)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1(:[c&!H0]:c(:[c&!H0]:c(:c:1-[#8&!H0])-[F,Cl,Br,I])-[F,Cl,Br,I])-[#16](=[#8])(=[#8])-[#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "thio_ketone(43)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]-[#6](=[#16])-[#6]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "sulfonamide_B(41)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1:c:c(:c:c:c:1-[#8&!H0])-[#7&!H0]-[#16](=[#8])=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "anil_no_alk(40)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1(:[c&!H0]:[c&!H0]:c(:[c&!H0]:[c&!H0]:1)-[$([#8]),$([#7]),$([#6&!H0&!H1])])-[#7&!H0&!H1]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "thiophene_amino_Ab(40)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[c;!H0,$(c-[#6&!H0&!H1]),$(c-[#6]:[#6])]1:c(:c(:c(:s:1)-[#7&!H0]-[#6](=[#8])-[#6])-[#6](=[#8])-[#8])-[$([#6]1:[#6]:[#6]:[#6]:[#6]:[#6]:1),$([#6]1:[#16]:[#6]:[#6]:[#6]:1)]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "het_pyridiniums_A(39)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7&+]1(:[#6]:[#6]:[!#1]:c2:c:1:[c&!H0]:[c;!H0,$(c-[#7])]:c:c:2)-[$([#6&!H0&!H1&!H2]),$([#8&X1]),$([#6&!H0&!H1]-[#6&!H0]=[#6&!H0&!H1]),$([#6&!H0&!H1]-[#6&!H0&!H1]-[#8&!H0]),$([#6&!H0&!H1]-[#6](=[#8])-[#6]),$([#6&!H0&!H1]-[#6](=[#8])-[#7&!H0]-[#6]:[#6]),$([#6&!H0&!H1]-[#6&!H0&!H1&!H2])]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "anthranil_one_A(38)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1:c:c:c:c(:c:1-[#7&!H0;!H1,!$([#7]-[#6]=[#8])])-[#6](-[#6]:[#6])=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "cyano_imine_A(37)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7&!H0]-[#7]=[#6](-[#6]#[#7])-[#6]=[!#6&!#1&!R]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "diazox_sulfon_A(36)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7](-c1:c:c:c:c:c:1)-[#16](=[#8])(=[#8])-[#6]1:[#6]:[#6]:[#6]:[#6]2:[#7]:[$([#8]),$([#16])]:[#7]:[#6]:1:2"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "hzone_anil_di_alk(35)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6&!H0&!H1]-[#7](-[#6&!H0&!H1])-c1:[c&!H0]:[c&!H0]:c(:[c&!H0]:[c&!H0]:1)-[#6&!H0]=[#7]-[#7]-[$([#6](=[#8])-[#6&!H0&!H1]-[#16]-[#6]:[#7]),$([#6](=[#8])-[#6&!H0&!H1]-[!#1]:[!#1]:[#7]),$([#6](=[#8])-[#6]:[#6]-[#8&!H0]),$([#6]:[#7]),$([#6&!H0&!H1]-[#6&!H0]-[#8&!H0])]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "rhod_sat_A(33)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7]1-[#6](=[#16])-[#16]-[#6&X4]-[#6]-1=[#8]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "hzone_enamin(30)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7&!H0]-[#7]=[#6]-[#6;!H0,$(*(-[#6])-[#6])]=[#6](-[#6])-&!@[$([#7]),$([#8&!H0])]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "pyrrole_B(29)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "n1(-[#6]2:[!#1]:[#6]:[#6]:[#6]:[#6]:2)c(c[c&!H0]c1-[#6]:[#6])-[#6&X4]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "thiophene_hydroxy(28)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "s1ccc(c1)-[#8&!H0]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "cyano_pyridone_B(27)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(=,:[#6](-,:[#6](=[#8])-,:[#7]-,:[#6](=,:[#7]-,:1)-,:[!#6&!#1])-[#6]#[#7])-[#6]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "imine_one_sixes(27)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(-[#6](=[#8])-[#7]-[#6](=[#8])-[#7]-[#6]-1=[#8])=[#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "dyes5A(27)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6&!H0&!H1]-[#7]([#6]:[#6])~[#6][#6]=,:[#6]-[#6]~[#6][#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "naphth_amino_A(25)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1:c2:c:c:c:c3:c:2:c(:c:c:1)-,:[#7]-,:[#6]=,:[#7]-,:3"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "naphth_amino_B(25)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1:c2:c:c:c:c3:c:2:c(:c:c:1)-[#7&!H0]-[#6&X4]-[#7&!H0]-3"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_one_ester(24)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]-[#6](=[#8])-[#6&!H0]=[#6](-[#7&!H0]-[#6])-[#6](=[#8])-[#8]-[#6]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "thio_dibenzo(23)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#16]=[#6]1-[#6]=,:[#6]-[!#6&!#1]-[#6]=,:[#6]-1"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "cyano_cyano_A(23)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6](-[#6]#[#7])(-[#6]#[#7])-[#6](-[$([#6]#[#7]),$([#6]=[#7])])-[#6]#[#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "hzone_acyl_naphthol(22)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c12:[c&!H0]:[c&!H0]:[c&!H0]:[c&!H0]:c:1:[c&!H0]:c(:c(:[c&!H0]:2)-[#8&!H0])-[#6](=[#8])-[#7&!H0]-[#7]=[#6]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "het_65_A(21)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#8]=[#6]-c1c2nc(-[#6&!H0&!H1])cc(-[#8&!H0])n2nc1"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "imidazole_A(19)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "n1:c(:[n&!H0]:c(:c:1-c1:c:c:c:c:c:1)-c1:c:c:c:c:c:1)-[#6]:[!#1]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_cyano_A(19)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6](-[#6]#[#7])(-[#6]#[#7])=[#6]-c1:c:c:c:c:c:1"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "anthranil_acid_A(19)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1(:c:c:c:c:c:1-[#7&!H0]-[#7]=[#6])-[#6](=[#8])-[#8&!H0]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "dyes3A(19)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7&+]([#6]:[#6])=,:[#6]-[#6&!H0]=[#6]-[#7](-[#6&X4])-[#6]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "dhp_bis_amino_CN(19)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7&!H0&!H1]-[#6]1=[#6](-[#6]#[#7])-[#6&!H0](-[#6]:[#6])-[#6](=[#6](-[#7&!H0&!H1])-[#16]-1)-[#6]#[#7]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "het_6_tetrazine(18)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7]~[#6]1:[#7]:[#7]:[#6](:[$([#7]),$([#6&!H0]),$([#6]-[#7&!H0])]:[$([#7]),$([#6]-[#7])]:1)-[$([#7&!H0]),$([#8]-[#6&!H0&!H1])]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_one_hal(17)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]-[#6]=[#6](-[F,Cl,Br,I])-[#6](=[#8])-[#6]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "cyano_imine_B(17)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6](-[#6]#[#7])(-[#6]#[#7])=[#7]-[#7&!H0]-c1:c:c:c:c:c:1"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "thiaz_ene_B(17)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#6]1(=,:[#6](-&!@[#6](=[#8])-[#7]-[#6&!H0&!H1])-,:[#16]-,:[#6](-,:[#7]-,:1-,:[$([#6&!H0&!H1]-[#6&!H0]=[#6&!H0&!H1]),$([#6]:[#6])])=[#16])-,:[$([#7]-[#6](=[#8])-[#6]:[#6]),$([#7&!H0&!H1])]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_rhod_B(16)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#16]1-[#6](=[#8])-[#7]-[#6](=[#8])-[#6]-1=[#6&!H0]-[$([#6]-[#35]),$([#6]:[#6&!H0]:[#6](-[F,Cl,Br,I]):[#6]:[#6]-[F,Cl,Br,I]),$([#6]:[#6&!H0]:[#6&!H0]:[#6]-[#16]-[#6&!H0&!H1]),$([#6]:[#6]:[#6]:[#6]:[#6]:[#6]:[#6]:[#6]:[#6]:[#6]-[#8]-[#6&!H0&!H1]),$([#6]1:[#6](-[#6&!H0&!H1]):[#7](-[#6&!H0&!H1]):[#6](-[#6&!H0&!H1]):[#6]:1)]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "thio_carbonate_A(15)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#8]1-,:[#6](-,:[#16]-,:c2:c-,:1:c:c:c(:c:2)-,:[$([#7]),$([#8])])=[$([#8]),$([#16])]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "anil_di_alk_furan_A(15)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "[#7](-[#6&!H0&!H1])(-[#6&!H0&!H1])-c1:[c&!H0]:[c&!H0]:c(:o:1)-[#6]=[#7]-[#7&!H0]-[#6]=[!#6&!#1]"
+  },
+  {
+    "catalog": "PAINS_B",
+    "name": "ene_five_het_F(15)",
+    "description": "PAINS filters (family B)",
+    "reference": "Baell JB, Holloway GA. New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays. J Med Chem 53 (2010) 2719D40. doi:10.1021/jm901137j.",
+    "smarts": "c1(:c:c:c:c:c:1)-[#6&!H0]=&!@[#6]1-[#6](=[#8])-c2:c:c:c:c:c:2-[#16]-1"
+  }
+]

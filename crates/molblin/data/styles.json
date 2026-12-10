@@ -1,0 +1,178 @@
+[
+  {
+    "name": "ACS Document 1996",
+    "preset": "AcsDocument1996",
+    "fixed_bond_length_pt": 14.4,
+    "chain_angle_deg": 120.0,
+    "bond_spacing_ratio": 0.18,
+    "line_width_pt": 0.6,
+    "bold_width_pt": 2.0,
+    "hash_spacing_pt": 2.5,
+    "margin_width_pt": 1.6,
+    "atom_label_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 10.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "caption_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 10.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "stereo_label_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 8.0,
+      "bold": false,
+      "italic": true,
+      "line_spacing": 1.2
+    }
+  },
+  {
+    "name": "RSC",
+    "preset": "Rsc",
+    "fixed_bond_length_pt": 12.2,
+    "chain_angle_deg": 120.0,
+    "bond_spacing_ratio": 0.18,
+    "line_width_pt": 0.6,
+    "bold_width_pt": 1.6,
+    "hash_spacing_pt": 2.0,
+    "margin_width_pt": 1.2,
+    "atom_label_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 8.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "caption_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 8.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "stereo_label_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 7.0,
+      "bold": false,
+      "italic": true,
+      "line_spacing": 1.2
+    }
+  },
+  {
+    "name": "Wiley",
+    "preset": "Wiley",
+    "fixed_bond_length_pt": 17.0,
+    "chain_angle_deg": 120.0,
+    "bond_spacing_ratio": 0.18,
+    "line_width_pt": 0.7,
+    "bold_width_pt": 2.0,
+    "hash_spacing_pt": 2.5,
+    "margin_width_pt": 1.8,
+    "atom_label_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 10.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "caption_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 10.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "stereo_label_font": {
+      "family": "Arial",
+      "fallback_families": [
+        "Helvetica",
+        "sans-serif"
+      ],
+      "size_pt": 8.0,
+      "bold": false,
+      "italic": true,
+      "line_spacing": 1.2
+    }
+  },
+  {
+    "name": "Nature",
+    "preset": "Nature",
+    "fixed_bond_length_pt": 12.0,
+    "chain_angle_deg": 120.0,
+    "bond_spacing_ratio": 0.18,
+    "line_width_pt": 0.5,
+    "bold_width_pt": 1.6,
+    "hash_spacing_pt": 2.0,
+    "margin_width_pt": 1.2,
+    "atom_label_font": {
+      "family": "Helvetica",
+      "fallback_families": [
+        "Arial",
+        "sans-serif"
+      ],
+      "size_pt": 7.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "caption_font": {
+      "family": "Helvetica",
+      "fallback_families": [
+        "Arial",
+        "sans-serif"
+      ],
+      "size_pt": 7.0,
+      "bold": false,
+      "italic": false,
+      "line_spacing": 1.2
+    },
+    "stereo_label_font": {
+      "family": "Helvetica",
+      "fallback_families": [
+        "Arial",
+        "sans-serif"
+      ],
+      "size_pt": 6.0,
+      "bold": false,
+      "italic": true,
+      "line_spacing": 1.2
+    }
+  }
+]

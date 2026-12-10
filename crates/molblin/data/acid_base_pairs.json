@@ -1,0 +1,167 @@
+[
+  {
+    "name": "-OSO3H",
+    "acid_smarts": "OS(=O)(=O)[OH]",
+    "base_smarts": "OS(=O)(=O)[O-]"
+  },
+  {
+    "name": "-SO3H",
+    "acid_smarts": "[!O]S(=O)(=O)[OH]",
+    "base_smarts": "[!O]S(=O)(=O)[O-]"
+  },
+  {
+    "name": "-OSO2H",
+    "acid_smarts": "O[SD3](=O)[OH]",
+    "base_smarts": "O[SD3](=O)[O-]"
+  },
+  {
+    "name": "-SO2H",
+    "acid_smarts": "[!O][SD3](=O)[OH]",
+    "base_smarts": "[!O][SD3](=O)[O-]"
+  },
+  {
+    "name": "-OPO3H2",
+    "acid_smarts": "OP(=O)([OH])[OH]",
+    "base_smarts": "OP(=O)([OH])[O-]"
+  },
+  {
+    "name": "-PO3H2",
+    "acid_smarts": "[!O]P(=O)([OH])[OH]",
+    "base_smarts": "[!O]P(=O)([OH])[O-]"
+  },
+  {
+    "name": "-CO2H",
+    "acid_smarts": "C(=O)[OH]",
+    "base_smarts": "C(=O)[O-]"
+  },
+  {
+    "name": "thiophenol",
+    "acid_smarts": "c[SH]",
+    "base_smarts": "c[S-]"
+  },
+  {
+    "name": "(-OPO3H)-",
+    "acid_smarts": "OP(=O)([O-])[OH]",
+    "base_smarts": "OP(=O)([O-])[O-]"
+  },
+  {
+    "name": "(-PO3H)-",
+    "acid_smarts": "[!O]P(=O)([O-])[OH]",
+    "base_smarts": "[!O]P(=O)([O-])[O-]"
+  },
+  {
+    "name": "phthalimide",
+    "acid_smarts": "O=C2c1ccccc1C(=O)[NH]2",
+    "base_smarts": "O=C2c1ccccc1C(=O)[N-]2"
+  },
+  {
+    "name": "CO3H (peracetyl)",
+    "acid_smarts": "C(=O)O[OH]",
+    "base_smarts": "C(=O)O[O-]"
+  },
+  {
+    "name": "alpha-carbon-hydrogen-nitro group",
+    "acid_smarts": "O=N(O)[CH]",
+    "base_smarts": "O=N(O)[C-]"
+  },
+  {
+    "name": "-SO2NH2",
+    "acid_smarts": "S(=O)(=O)[NH2]",
+    "base_smarts": "S(=O)(=O)[NH-]"
+  },
+  {
+    "name": "-OBO2H2",
+    "acid_smarts": "OB([OH])[OH]",
+    "base_smarts": "OB([OH])[O-]"
+  },
+  {
+    "name": "-BO2H2",
+    "acid_smarts": "[!O]B([OH])[OH]",
+    "base_smarts": "[!O]B([OH])[O-]"
+  },
+  {
+    "name": "phenol",
+    "acid_smarts": "c[OH]",
+    "base_smarts": "c[O-]"
+  },
+  {
+    "name": "SH (aliphatic)",
+    "acid_smarts": "C[SH]",
+    "base_smarts": "C[S-]"
+  },
+  {
+    "name": "(-OBO2H)-",
+    "acid_smarts": "OB([O-])[OH]",
+    "base_smarts": "OB([O-])[O-]"
+  },
+  {
+    "name": "(-BO2H)-",
+    "acid_smarts": "[!O]B([O-])[OH]",
+    "base_smarts": "[!O]B([O-])[O-]"
+  },
+  {
+    "name": "cyclopentadiene",
+    "acid_smarts": "C1=CC=C[CH2]1",
+    "base_smarts": "c1ccc[cH-]1"
+  },
+  {
+    "name": "-CONH2",
+    "acid_smarts": "C(=O)[NH2]",
+    "base_smarts": "C(=O)[NH-]"
+  },
+  {
+    "name": "imidazole",
+    "acid_smarts": "c1cnc[nH]1",
+    "base_smarts": "c1cnc[n-]1"
+  },
+  {
+    "name": "-OH (aliphatic alcohol)",
+    "acid_smarts": "[CX4][OH]",
+    "base_smarts": "[CX4][O-]"
+  },
+  {
+    "name": "alpha-carbon-hydrogen-keto group",
+    "acid_smarts": "O=C([!O])[C!H0+0]",
+    "base_smarts": "O=C([!O])[C-]"
+  },
+  {
+    "name": "alpha-carbon-hydrogen-acetyl ester group",
+    "acid_smarts": "OC(=O)[C!H0+0]",
+    "base_smarts": "OC(=O)[C-]"
+  },
+  {
+    "name": "sp carbon hydrogen",
+    "acid_smarts": "C#[CH]",
+    "base_smarts": "C#[C-]"
+  },
+  {
+    "name": "alpha-carbon-hydrogen-sulfone group",
+    "acid_smarts": "CS(=O)(=O)[C!H0+0]",
+    "base_smarts": "CS(=O)(=O)[C-]"
+  },
+  {
+    "name": "alpha-carbon-hydrogen-sulfoxide group",
+    "acid_smarts": "C[SD3](=O)[C!H0+0]",
+    "base_smarts": "C[SD3](=O)[C-]"
+  },
+  {
+    "name": "-NH2",
+    "acid_smarts": "[CX4][NH2]",
+    "base_smarts": "[CX4][NH-]"
+  },
+  {
+    "name": "benzyl hydrogen",
+    "acid_smarts": "c[CX4H2]",
+    "base_smarts": "c[CX3H-]"
+  },
+  {
+    "name": "sp2-carbon hydrogen",
+    "acid_smarts": "[CX3]=[CX3!H0+0]",
+    "base_smarts": "[CX3]=[CX2-]"
+  },
+  {
+    "name": "sp3-carbon hydrogen",
+    "acid_smarts": "[CX4!H0+0]",
+    "base_smarts": "[CX3-]"
+  }
+]
