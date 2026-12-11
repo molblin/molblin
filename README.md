@@ -3,6 +3,8 @@
 **Pure-Rust cheminformatics library, streaming CLI, and Model Context Protocol (MCP) server.**
 
 [![CI](https://github.com/molblin/molblin/actions/workflows/ci.yml/badge.svg)](https://github.com/molblin/molblin/actions/workflows/ci.yml)
+[![Crates.io](https://img.shields.io/crates/v/molblin.svg)](https://crates.io/crates/molblin)
+[![docs.rs](https://img.shields.io/docsrs/molblin)](https://docs.rs/molblin)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![Rust 1.100+](https://img.shields.io/badge/rust-1.100%2B-orange.svg)](https://www.rust-lang.org/)
 [![WASM Ready](https://img.shields.io/badge/target-wasm32--unknown--unknown-purple.svg)](#development)
@@ -70,10 +72,10 @@ fn main() -> ChemResult<()> {
 
 ### 2. Streaming CLI
 
-Install the `molblin` binary from the workspace root (or via `cargo install molblin-cli` once published):
+Install the `molblin` binary from crates.io (or from a local checkout with `cargo install --path crates/molblin-cli`):
 
 ```sh
-cargo install --path crates/molblin-cli
+cargo install molblin-cli
 ```
 
 Filter compounds containing a carboxylic acid, standardize to fragment parent, and compute descriptors as CSV:

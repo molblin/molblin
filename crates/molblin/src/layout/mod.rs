@@ -72,7 +72,7 @@ pub enum TetrahedralTarget {
     PseudoR,
     PseudoS,
     Either,
-    /// Viewed from neighbors[0] toward the center. None denotes an implicit ligand.
+    /// Viewed from `neighbors[0]` toward the center. None denotes an implicit ligand.
     Parity {
         neighbors: [Option<usize>; 4],
         clockwise: bool,

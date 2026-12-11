@@ -1,10 +1,10 @@
 # molblin CLI and MCP server
 
-Install the `molblin` binary from the workspace root, or run a command directly with Cargo.
+Install the `molblin` binary from crates.io (or from a local workspace checkout with `cargo install --path crates/molblin-cli`):
 
 ```sh
-cargo install --path crates/molblin-cli
-printf '%s\n' 'CCO' | cargo run -p molblin-cli -- info
+cargo install molblin-cli
+printf '%s\n' 'CCO' | molblin info
 ```
 
 ## Working with records
