@@ -4,6 +4,10 @@
 
 Install from crates.io with `cargo install molblin-cli` or from the repository root with `cargo install --path crates/molblin-cli`.
 
+## Upgrading from 0.1.0
+
+Version 0.2.0 removes the `molblin mcp` subcommand. If your MCP client launches that command, keep the 0.1.0 binary in place until you have configured a separate server.
+
 ## Working with records
 
 Omit input paths to read stdin. Most analysis commands emit one JSON object per line by default. Use `--format csv` for a table or `--output PATH` to write a file.
