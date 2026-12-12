@@ -1,0 +1,76 @@
+name: Release binaries
+
+on:
+  push:
+    tags: ['molblin-cli-v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing CLI release tag to build (e.g. molblin-cli-v0.2.0)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - target: aarch64-apple-darwin
+            os: macos-14
+          - target: x86_64-apple-darwin
+            os: macos-14
+          - target: x86_64-unknown-linux-gnu
+            os: ubuntu-latest
+          - target: x86_64-pc-windows-msvc
+            os: windows-latest
+    runs-on: ${{ matrix.os }}
+    env:
+      TARGET: ${{ matrix.target }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ env.TAG }}
+      - uses: dtolnay/rust-toolchain@1.100.1
+        with:
+          targets: ${{ matrix.target }}
+      - run: cargo build --release --locked --package molblin-cli --bin molblin --target ${{ matrix.target }}
+      - name: Package Unix archive
+        if: runner.os != 'Windows'
+        run: |
+          mkdir -p stage dist
+          cp "target/$TARGET/release/molblin" README.md LICENSE-APACHE LICENSE-MIT stage/
+          tar -czf "dist/$TAG-$TARGET.tar.gz" -C stage molblin README.md LICENSE-APACHE LICENSE-MIT
+      - name: Package Windows archive
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path dist
+          Compress-Archive -Path "target/$env:TARGET/release/molblin.exe",README.md,LICENSE-APACHE,LICENSE-MIT -DestinationPath "dist/$env:TAG-$env:TARGET.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.target }}
+          path: dist/*
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Compute release checksums
+        working-directory: dist
+        run: sha256sum *.tar.gz *.zip > SHA256SUMS.txt
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.TAG }}
+          files: dist/*
+          fail_on_unmatched_files: true

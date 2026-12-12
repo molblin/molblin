@@ -1,11 +1,8 @@
-# molblin CLI and MCP server
+# molblin CLI
 
-Install the `molblin` binary from crates.io (or from a local workspace checkout with `cargo install --path crates/molblin-cli`):
+## Quickstart
 
-```sh
-cargo install molblin-cli
-printf '%s\n' 'CCO' | molblin info
-```
+Install from crates.io with `cargo install molblin-cli` or from the repository root with `cargo install --path crates/molblin-cli`.
 
 ## Working with records
 
@@ -39,44 +36,6 @@ Standardize a salt, then render the fragment parent as SVG.
 printf '%s\n' 'CC(=O)[O-].[Na+]' |
   molblin standardize --preset fragment-parent --format smi |
   molblin depict --output parent.svg
-```
-
-## Model Context Protocol
-
-A client can launch `molblin mcp` over stdio. For Streamable HTTP, start the server separately and connect to `http://127.0.0.1:8787/mcp`.
-
-```sh
-molblin mcp --transport http --bind 127.0.0.1:8787
-```
-
-| Task | MCP tools |
-| --- | --- |
-| Inspect and validate | `molblin_parse_and_info`, `molblin_validate` |
-| Prepare and profile | `molblin_standardize`, `molblin_properties` |
-| Search and screen | `molblin_substructure_match`, `molblin_screen_alerts` |
-| Compare compounds | `molblin_similarity_search`, `molblin_cluster_butina` |
-| Export structures | `molblin_convert`, `molblin_depict` |
-
-### Client setup
-
-**Claude Desktop** uses `claude_desktop_config.json`. **Cursor** uses `.cursor/mcp.json` in the project root. Paste this stdio configuration into either file, merging the `molblin` entry if you already have servers. If the client cannot find Cargo-installed binaries, replace `molblin` in `command` with the absolute path from `command -v molblin`. Restart Claude Desktop after saving. [Claude Desktop setup](https://py.sdk.modelcontextprotocol.io/get-started/real-host/) · [Cursor setup](https://cursor.com/guides/coding-agent-mcp)
-
-```json
-{
-  "mcpServers": {
-    "molblin": { "command": "molblin", "args": ["mcp"] }
-  }
-}
-```
-
-**Antigravity IDE** can connect to the HTTP server started above. Under MCP Servers, select Manage MCP Servers → View raw config and add this entry to `mcp_config.json`. [Antigravity MCP setup](https://antigravity.google/docs/mcp/)
-
-```json
-{
-  "mcpServers": {
-    "molblin": { "serverUrl": "http://127.0.0.1:8787/mcp" }
-  }
-}
 ```
 
 ## License

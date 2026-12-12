@@ -1,6 +1,6 @@
 [package]
 name = "molblin"
-version.workspace = true
+version = "0.2.0"
 edition.workspace = true
 rust-version.workspace = true
 description = "Pure-Rust, WASM-portable cheminformatics library: SMILES/SMARTS, MOL/SDF/RXN, 2D layout, CIP stereo, standardization, descriptors, alerts, fingerprints, clustering, and SVG/PNG depiction"
@@ -13,7 +13,7 @@ keywords = ["chemistry", "cheminformatics", "smiles", "smarts", "rdkit"]
 categories = ["science", "algorithms", "wasm"]
 
 [features]
-default = []
+default = ["png"]
 png = ["dep:fontdb", "dep:png", "dep:resvg", "dep:tiny-skia", "dep:usvg"]
 
 [dependencies]

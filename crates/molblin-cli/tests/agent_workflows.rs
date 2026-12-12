@@ -1,10 +1,8 @@
 //! M4-04. Exercise the public batch interfaces as an agent would, joining
 //! descriptor and search results back to the submitted structures by record ID.
-use molblin_cli::mcp::transport::HttpServer;
 use serde_json::{Value, json};
 use std::{
-    io::{BufRead, BufReader, Read, Write},
-    net::{SocketAddr, TcpStream},
+    io::Write,
     process::{Command, Stdio},
 };
 
@@ -52,139 +50,52 @@ fn cli(args: &[&str], input: &str, code: i32) -> Vec<u8> {
     })
 }
 
-fn rpc(method: &str, params: Value) -> Value {
-    use std::sync::atomic::{AtomicUsize, Ordering};
-    static NEXT_ID: AtomicUsize = AtomicUsize::new(1);
-    let id = NEXT_ID.fetch_add(1, Ordering::Relaxed);
-    json!({"jsonrpc":"2.0","id":id,"method":method,"params":params})
+fn rows(cmd: &[&str], records: &[Value], code: i32) -> Vec<Value> {
+    // Exercise the SDF reader with a real multi-record stream.
+    let input = if records[0]["molblock"].is_string() {
+        records
+            .iter()
+            .map(|r| format!("{}$$$$\n", string(&r["molblock"])))
+            .collect()
+    } else {
+        jsonl(records)
+    };
+    let out = cli(cmd, &input, code);
+    String::from_utf8(out)
+        .unwrap()
+        .lines()
+        .map(|line| serde_json::from_str(line).unwrap())
+        .collect()
 }
-
-enum Surface<'a> {
-    Cli,
-    Mcp(&'a mut dyn FnMut(Value) -> Value),
-}
-impl Surface<'_> {
-    fn tool(&mut self, name: &str, args: Value) -> Value {
-        let Self::Mcp(send) = self else {
-            unreachable!()
-        };
-        let reply = send(rpc(
-            "tools/call",
-            json!({"name":format!("molblin_{name}"),"arguments":args}),
-        ));
-        assert_eq!(reply["result"]["isError"], false, "{reply}");
-        reply["result"].clone()
-    }
-
-    fn rows(
-        &mut self,
-        cmd: &[&str],
-        tool: &str,
-        options: Value,
-        records: &[Value],
-        code: i32,
-    ) -> Vec<Value> {
-        match self {
-            Self::Cli => {
-                // Exercise the SDF reader with a real multi-record stream.
-                let input = if records[0]["molblock"].is_string() {
-                    records
-                        .iter()
-                        .map(|r| format!("{}$$$$\n", string(&r["molblock"])))
-                        .collect()
-                } else {
-                    jsonl(records)
-                };
-                let out = cli(cmd, &input, code);
-                String::from_utf8(out)
-                    .unwrap()
-                    .lines()
-                    .map(|line| serde_json::from_str(line).unwrap())
-                    .collect()
-            }
-            Self::Mcp(_) => {
-                let (input, output) = match tool {
-                    "similarity_search" => ("library", "hits"),
-                    "cluster_butina" => ("molecules", "clusters"),
-                    _ => ("molecules", "results"),
-                };
-                let mut args = options;
-                args[input] = json!(records);
-                let payload = &self.tool(tool, args)["structuredContent"];
-                assert_eq!(payload["total"], records.len());
-                let failed = usize::from(code == 2);
-                assert_eq!(payload["failed"], failed, "{payload}");
-                assert_eq!(payload["succeeded"], records.len() - failed);
-                array(&payload[output]).to_vec()
-            }
-        }
-    }
-
-    fn grid(&mut self, cells: &[Value], scaffold: bool) {
-        let (flag, key, pattern, color) = if scaffold {
-            (
-                "--highlight-smarts",
-                "highlight_smarts",
-                SCAFFOLD,
-                "#3cb4f0",
-            )
+fn grid(cells: &[Value], scaffold: bool) {
+    let (flag, pattern, color) = if scaffold {
+        ("--highlight-smarts", SCAFFOLD, "#3cb4f0")
+    } else {
+        ("--highlight-alerts", "all", "#ff8c3c")
+    };
+    for format in ["svg", "png"] {
+        let bytes = cli(
+            &[
+                "depict", "--grid", flag, pattern, "--dpi", "72", "--format", format,
+            ],
+            &jsonl(cells),
+            0,
+        );
+        if format == "png" {
+            check_png(&bytes);
         } else {
-            ("--highlight-alerts", "highlight_alerts", "all", "#ff8c3c")
-        };
-        for format in ["svg", "png"] {
-            let bytes = match self {
-                Self::Cli => cli(
-                    &[
-                        "depict", "--grid", flag, pattern, "--dpi", "72", "--format", format,
-                    ],
-                    &jsonl(cells),
-                    0,
-                ),
-                Self::Mcp(_) => {
-                    let reply = self.tool(
-                        "depict",
-                        json!({"molecules":cells,"grid":true,key:pattern,"dpi":72,"format":format}),
-                    );
-                    let data = &reply["structuredContent"];
-                    assert_eq!(data["rendered_count"], cells.len(), "{data}");
-                    if format == "svg" {
-                        string(&data["svg"]).as_bytes().to_vec()
-                    } else {
-                        let block = array(&reply["content"])
-                            .iter()
-                            .find(|b| b["type"] == "image")
-                            .unwrap();
-                        assert_eq!(block["mimeType"], "image/png");
-                        assert_eq!(block["data"], data["png_base64"]);
-                        let len = data["byte_length"].as_u64().unwrap() as usize;
-                        let decoded =
-                            molblin::BitVector::from_base64(len * 8, string(&block["data"]))
-                                .unwrap();
-                        decoded
-                            .words()
-                            .iter()
-                            .flat_map(|w| w.to_le_bytes())
-                            .take(len)
-                            .collect()
-                    }
-                }
-            };
-            if format == "png" {
-                check_png(&bytes);
-            } else {
-                let svg = String::from_utf8(bytes).unwrap();
-                assert!(svg.contains("<svg ") && svg.trim_end().ends_with("</svg>"));
+            let svg = String::from_utf8(bytes).unwrap();
+            assert!(svg.contains("<svg ") && svg.trim_end().ends_with("</svg>"));
+            assert!(
+                svg.lines()
+                    .any(|l| l.contains("<circle ") && l.contains(color))
+            );
+            for cell in cells {
                 assert!(
-                    svg.lines()
-                        .any(|l| l.contains("<circle ") && l.contains(color))
+                    svg.contains(string(&cell["id"])),
+                    "missing caption {}",
+                    cell["id"]
                 );
-                for cell in cells {
-                    assert!(
-                        svg.contains(string(&cell["id"])),
-                        "missing caption {}",
-                        cell["id"]
-                    );
-                }
             }
         }
     }
@@ -230,9 +141,9 @@ fn hit_list() -> Vec<Value> {
     ]
 }
 
-fn triage(surface: &mut Surface, corpus: &[Value]) -> Value {
+fn triage(corpus: &[Value]) -> Value {
     // FR-3.1.1.1 / FR-3.1.1.2. Keep valid neighbors around the error.
-    let validated = surface.rows(&["validate"], "validate", json!({}), corpus, 2);
+    let validated = rows(&["validate"], corpus, 2);
     assert_eq!(validated.len(), corpus.len());
     let mut valid = vec![];
     for (row, input) in validated.iter().zip(corpus) {
@@ -253,13 +164,7 @@ fn triage(surface: &mut Surface, corpus: &[Value]) -> Value {
             valid.push(input.clone());
         }
     }
-    let standardized = surface.rows(
-        &["standardize", "--audit"],
-        "standardize",
-        json!({"audit":true}),
-        &valid,
-        0,
-    );
+    let standardized = rows(&["standardize", "--audit"], &valid, 0);
     assert_eq!(standardized.len(), valid.len());
     let mut parents = vec![];
     for row in standardized {
@@ -285,7 +190,7 @@ fn triage(surface: &mut Surface, corpus: &[Value]) -> Value {
         parents.push(record(string(&row["id"]), smiles));
     }
 
-    let profiles = surface.rows(&["props"], "properties", json!({}), &parents, 0);
+    let profiles = rows(&["props"], &parents, 0);
     assert_eq!(profiles.len(), parents.len());
     let mut hits = vec![];
     for p in profiles {
@@ -308,13 +213,7 @@ fn triage(surface: &mut Surface, corpus: &[Value]) -> Value {
         }
     }
     assert_eq!(hits.len(), parents.len() - 2);
-    let screened = surface.rows(
-        &["alerts", "--catalog", "all"],
-        "screen_alerts",
-        json!({"catalogs":["all"]}),
-        &hits,
-        0,
-    );
+    let screened = rows(&["alerts", "--catalog", "all"], &hits, 0);
     assert_eq!(screened.len(), hits.len());
     let mut clean = vec![];
     let mut cells = vec![];
@@ -365,13 +264,7 @@ fn triage(surface: &mut Surface, corpus: &[Value]) -> Value {
             ));
         }
     }
-    let clusters = surface.rows(
-        &["cluster", "--fp", "ecfp4", "--cutoff", "0.5"],
-        "cluster_butina",
-        json!({"fingerprint":"ecfp4","cutoff":0.5}),
-        &clean,
-        0,
-    );
+    let clusters = rows(&["cluster", "--fp", "ecfp4", "--cutoff", "0.5"], &clean, 0);
     let mut groups = vec![];
     for cluster in clusters {
         let mut members: Vec<&str> = array(&cluster["member_ids"]).iter().map(string).collect();
@@ -388,11 +281,11 @@ fn triage(surface: &mut Surface, corpus: &[Value]) -> Value {
         json!(groups),
         json!([["caffeine"], ["homolog", "ibu"], ["pyridone"]])
     );
-    surface.grid(&cells, false);
+    grid(&cells, false);
     json!({"parents":parents,"hits":hits,"rules":rules,"groups":groups})
 }
 
-fn sar(surface: &mut Surface) -> Value {
+fn sar() -> Value {
     let library = vec![
         record("naproxen", "COc1ccc2cc(C(C)C(=O)O)ccc2c1"),
         record("caffeine", CAFFEINE),
@@ -402,13 +295,7 @@ fn sar(surface: &mut Surface) -> Value {
         record("phenyl", "CC(c1ccccc1)C(=O)O"),
         record("cyclohexanol", "OC1CCCCC1"),
     ];
-    let matches = surface.rows(
-        &["match", SCAFFOLD, "--unique"],
-        "substructure_match",
-        json!({"smarts":SCAFFOLD,"unique":true}),
-        &library,
-        2,
-    );
+    let matches = rows(&["match", SCAFFOLD, "--unique"], &library, 2);
     assert_eq!(matches.len(), library.len());
     let mut matched = vec![];
     for (m, input) in matches.iter().zip(&library) {
@@ -427,7 +314,7 @@ fn sar(surface: &mut Surface) -> Value {
             matched.push(input.clone());
         }
     }
-    let ranked = surface.rows(
+    let ranked = rows(
         &[
             "sim",
             "--query",
@@ -441,8 +328,6 @@ fn sar(surface: &mut Surface) -> Value {
             "--threshold",
             "0.4",
         ],
-        "similarity_search",
-        json!({"query":IBU,"fingerprint":"ecfp4","metric":"tanimoto","top_k":3,"threshold":0.4}),
         &matched,
         0,
     );
@@ -460,12 +345,12 @@ fn sar(surface: &mut Surface) -> Value {
     }
     assert_eq!(scores[0], 1.0);
     assert!(scores.windows(2).all(|p| p[0] > p[1] && p[1] >= 0.4));
-    surface.grid(&cells, true);
+    grid(&cells, true);
     json!({"matched":matched,"ranking":cells,"scores":scores})
 }
 
 #[test]
-fn hit_list_triage_cli_and_stdio() {
+fn hit_list_triage_cli() {
     let smiles = hit_list();
     let sdf = String::from_utf8(cli(&["convert", "--format", "sdf"], &jsonl(&smiles), 0)).unwrap();
     let blocks: Vec<_> = sdf
@@ -473,71 +358,17 @@ fn hit_list_triage_cli_and_stdio() {
         .map(|block| json!({"id":block.lines().next().unwrap(),"molblock":block}))
         .collect();
     assert_eq!(blocks.len(), smiles.len());
-    let mut child = Command::new(BIN)
-        .arg("mcp")
-        .stdin(Stdio::piped())
-        .stdout(Stdio::piped())
-        .spawn()
-        .unwrap();
-    let mut stdin = child.stdin.take().unwrap();
-    let mut stdout = BufReader::new(child.stdout.take().unwrap());
-    let mut send = |request: Value| {
-        writeln!(stdin, "{request}").unwrap();
-        if request.get("id").is_none() {
-            return Value::Null;
-        }
-        let mut line = String::new();
-        stdout.read_line(&mut line).unwrap();
-        serde_json::from_str(&line).unwrap()
-    };
-    initialize(&mut send);
-    let expected = triage(&mut Surface::Cli, &smiles);
-    for corpus in [&smiles, &blocks] {
-        assert_eq!(triage(&mut Surface::Mcp(&mut send), corpus), expected);
-    }
-    assert_eq!(triage(&mut Surface::Cli, &blocks), expected);
-    drop(stdin);
-    assert!(child.wait().unwrap().success());
+    let expected = triage(&smiles);
+    assert_eq!(triage(&blocks), expected);
 }
-
-fn initialize(send: &mut impl FnMut(Value) -> Value) {
-    let init = send(rpc(
-        "initialize",
-        json!({"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"workflow","version":"1"}}),
-    ));
-    assert_eq!(init["result"]["protocolVersion"], "2025-03-26");
-    send(json!({"jsonrpc":"2.0","method":"notifications/initialized"}));
-}
-
-fn http_post(addr: SocketAddr, session: &mut String, request: Value) -> Value {
-    let body = request.to_string();
-    let mut stream = TcpStream::connect(addr).unwrap();
-    write!(stream,"POST /mcp HTTP/1.1\r\nHost: {addr}\r\nContent-Type: application/json\r\nAccept: application/json, text/event-stream\r\n{session}Content-Length: {}\r\n\r\n{body}",body.len()).unwrap();
-    let mut response = String::new();
-    stream.read_to_string(&mut response).unwrap();
-    let (headers, body) = response.split_once("\r\n\r\n").unwrap();
-    if request.get("id").is_none() {
-        assert!(headers.starts_with("HTTP/1.1 202"));
-        return Value::Null;
-    }
-    assert!(headers.starts_with("HTTP/1.1 200"), "{headers}");
-    if session.is_empty() {
-        let id = headers
-            .lines()
-            .find(|l| l.starts_with("Mcp-Session-Id: "))
-            .unwrap();
-        *session = format!("{id}\r\n");
-    }
-    serde_json::from_str(body).unwrap()
+#[test]
+fn sar_expansion_cli() {
+    sar();
 }
 
 #[test]
-fn sar_expansion_cli_and_streamable_http() {
-    let expected = sar(&mut Surface::Cli);
-    let server = HttpServer::bind("127.0.0.1:0").unwrap().spawn().unwrap();
-    let mut session = String::new();
-    let mut send = |request| http_post(server.local_addr(), &mut session, request);
-    initialize(&mut send);
-    assert_eq!(sar(&mut Surface::Mcp(&mut send)), expected);
-    server.shutdown().unwrap();
+fn chemistry_cli_rejects_server_subcommand() {
+    let result = Command::new(BIN).arg("mcp").output().unwrap();
+    assert_eq!(result.status.code(), Some(1));
+    assert!(String::from_utf8_lossy(&result.stderr).contains("unrecognized subcommand"));
 }

@@ -1,7 +1,6 @@
 //! Streaming command-line interface over the stateless molblin library.
 pub mod commands;
 pub mod input;
-pub mod mcp;
 pub mod output;
 pub type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
 
@@ -93,10 +92,6 @@ impl Cli {
         }
     }
     pub fn run(self) -> Result<u8> {
-        if let Command::Mcp(args) = self.command {
-            mcp::run(args)?;
-            return Ok(0);
-        }
         let format = self.output_format()?;
         let mut command = Prepared::new(&self.command)?;
         let inputs = self.command.inputs();

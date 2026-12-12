@@ -1,0 +1,14 @@
+PackageIdentifier: molblin.molblin
+PackageVersion: 0.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: molblin.exe
+    PortableCommandAlias: molblin
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/molblin/molblin/releases/download/molblin-cli-v0.1.0/molblin-cli-v0.1.0-x86_64-pc-windows-msvc.zip
+    # Replace with the release archive hash from SHA256SUMS.txt.
+    InstallerSha256: '0000000000000000000000000000000000000000000000000000000000000000'
+ManifestType: installer
+ManifestVersion: 1.6.0

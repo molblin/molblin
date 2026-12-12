@@ -22,8 +22,6 @@ use std::collections::BinaryHeap;
 
 #[derive(Subcommand)]
 pub enum Command {
-    /// Serve cheminformatics tools over the Model Context Protocol.
-    Mcp(crate::mcp::McpArgs),
     /// Describe molecular composition, rings and stereocenters.
     Info { inputs: Vec<String> },
     /// Report chemical validation diagnostics.
@@ -106,7 +104,6 @@ impl Command {
             | Self::Fp { inputs, .. }
             | Self::Sim { inputs, .. }
             | Self::Cluster { inputs, .. } => inputs,
-            Self::Mcp(_) => &[],
             Self::Match(args) => &args.inputs,
             Self::Depict(args) => &args.inputs,
             Self::Convert(args) => &args.inputs,
@@ -130,7 +127,7 @@ impl Command {
             Self::Cluster { .. } => {
                 "cluster_id centroid_index centroid_id centroid_smiles size member_indices member_ids"
             }
-            Self::Mcp(_) | Self::Depict(_) => "",
+            Self::Depict(_) => "",
         };
         names.split_whitespace().map(String::from).collect()
     }

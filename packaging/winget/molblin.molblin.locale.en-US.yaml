@@ -1,0 +1,13 @@
+PackageIdentifier: molblin.molblin
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: molblin
+PackageName: molblin
+License: MIT OR Apache-2.0
+ShortDescription: Command-line cheminformatics tools.
+Tags:
+  - chemistry
+  - cheminformatics
+  - cli
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

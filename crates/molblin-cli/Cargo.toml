@@ -1,15 +1,15 @@
 [package]
 name = "molblin-cli"
-version.workspace = true
+version = "0.1.0"
 edition.workspace = true
 rust-version.workspace = true
-description = "Streaming cheminformatics CLI and built-in MCP server powered by molblin"
+description = "Streaming cheminformatics CLI powered by molblin"
 license.workspace = true
 repository.workspace = true
 homepage.workspace = true
 documentation = "https://docs.rs/molblin-cli"
 readme = "README.md"
-keywords = ["chemistry", "cheminformatics", "cli", "mcp", "rdkit"]
+keywords = ["chemistry", "cheminformatics", "cli", "rdkit"]
 categories = ["command-line-utilities", "science"]
 
 [[bin]]
@@ -21,7 +21,7 @@ doc = false
 path = "src/lib.rs"
 
 [dependencies]
-molblin = { version = "0.1.0", path = "../molblin", features = ["png"] }
+molblin = { version = "0.2.0", path = "../molblin", features = ["png"] }
 clap = { version = "4", features = ["derive"] }
 serde.workspace = true
 serde_json.workspace = true
